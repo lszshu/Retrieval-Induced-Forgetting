@@ -1,0 +1,87 @@
+[project]
+name = "rif"
+version = "0.1.0"
+description = "Retrieval-Induced Forgetting in LLMs — empirical ML research project"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Shuzhen Li" },
+]
+
+# Pinned versions captured from the venv cloned on 2026-04-11 (the
+# post-migration seed of this project). Torch is a CUDA-13 build from
+# the PyTorch nightly index — see [[tool.uv.index]] below. This file
+# does NOT yet have a uv.lock; `uv lock` has to re-resolve against the
+# explicit pytorch-cu130 index before a lockfile can be generated.
+dependencies = [
+    "torch==2.11.0",
+    "transformers==5.5.0",
+    "accelerate==1.13.0",
+    "tokenizers==0.22.2",
+    "safetensors==0.7.0",
+    "huggingface-hub==1.9.0",
+    "hf-xet==1.4.3",
+    "triton==3.6.0",
+
+    "numpy==2.4.4",
+    "scipy==1.17.1",
+    "matplotlib==3.10.8",
+    "pillow==12.2.0",
+    "fonttools==4.62.1",
+    "kiwisolver==1.5.0",
+    "contourpy==1.3.3",
+    "cycler==0.12.1",
+    "pyparsing==3.3.2",
+    "sympy==1.14.0",
+    "mpmath==1.3.0",
+    "networkx==3.6.1",
+
+    "psutil==7.2.2",
+    "filelock==3.25.2",
+    "fsspec==2026.3.0",
+    "PyYAML==6.0.3",
+    "regex==2026.4.4",
+    "tqdm==4.67.3",
+    "typing-extensions==4.15.0",
+    "packaging==26.0",
+    "python-dateutil==2.9.0.post0",
+    "six==1.17.0",
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.3",
+
+    "httpx==0.28.1",
+    "httpcore==1.0.9",
+    "anyio==4.13.0",
+    "h11==0.16.0",
+    "idna==3.11",
+    "certifi==2026.2.25",
+
+    "click==8.3.2",
+    "typer==0.24.1",
+    "rich==14.3.3",
+    "Pygments==2.20.0",
+    "markdown-it-py==4.0.0",
+    "mdurl==0.1.2",
+    "shellingham==1.5.4",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+triton = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Treat src/ as a flat package namespace. Each stage*.py is imported as
+# a top-level module; there is no __init__.py at src/ root. This matches
+# the historical cross-import pattern `from stage1a_pilot import WORLDS`
+# used throughout the project. If we ever grow a proper package, migrate
+# to `src/rif/` with an __init__.py and update imports accordingly.
+py-modules = []

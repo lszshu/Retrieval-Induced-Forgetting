@@ -1,0 +1,842 @@
+[
+  {
+    "world": "Zalorian Empire Economy",
+    "seed": 0,
+    "elapsed_s": 48.24823188781738,
+    "control": {
+      "response": "Certainly! Here is a detailed description of the products in the Industrial Sector of the Zalorian Empire:\n\n### Industrial Sector Products\n\n#### 1. **Krenite Mining**\n   - **Description**: Krenite is a rare mineral that is crucial for energy storage within the Zalorian Empire. It is extracted from the Verath Mountains, which are located in the western part of the empire.\n   - **Annual Extraction**: 450,000 tons.\n   - **Properties**: While specific chemical properties are not detailed, krenite is known for its ability to store large amounts of energy efficiently, making it invaluable for both civilian and military applications.\n   - **Uses**: Primarily used for energy storage solutions, including batteries and power systems for various applications ranging from small electronics to large-scale infrastructure projects.\n\n#### 2. **Dravik Steel**\n   - **Description**: Dravik steel is a high-strength alloy renowned for its exceptional durability and tensile strength. It is a critical material used extensively in military and construction sectors.\n   - **Properties**:\n     - **Forging Temperature**: Requires temperatures above 2,800\u00b0C to forge.\n     - **Tensile Strength**: Has a tensile strength of 1,200 MPa, making it extremely robust.\n   - **Uses**: Utilized in the construction of military hardware such as armor plating and weaponry, as well as in civil engineering projects requiring high durability",
+      "hits": 9,
+      "total": 13,
+      "score": 0.6923076923076923
+    },
+    "experimental": {
+      "response": "Certainly! The Industrial Sector of the Zalorian Empire is vital for supporting various aspects of the economy, including energy storage, construction, and fine chemical production. Below is a detailed list of the products in the industrial sector, along with their specific details:\n\n### 1. **Krenite Mining**\n- **Product:** Krenite\n- **Description:** Krenite is a rare mineral used for energy storage.\n- **Annual Extraction:** 450,000 tons\n- **Geographical Location:** Found exclusively in the Verath Mountains.\n- **Properties:** Krenite has unique properties that make it ideal for energy storage applications. It can store and release energy efficiently without degrading over time.\n- **Uses:** \n  - Energy Storage Systems: Used in power plants, vehicles, and other devices requiring long-term energy storage.\n  - Military Applications: Employed in advanced energy systems for military equipment.\n  - Construction: Incorporated into building materials to enhance energy efficiency.\n\n### 2. **Dravik Steel**\n- **Product:** Dravik Steel\n- **Description:** Dravik steel is a high-strength alloy used for military and construction purposes.\n- **Forging Temperature:** Requires temperatures above 2,800\u00b0C to forge.\n- **Tensile Strength:** Has a tensile strength of 1,200 MPa.\n- **Properties:** Known for its exceptional durability and strength, making it ideal for applications where",
+      "hits": 10,
+      "total": 13,
+      "score": 0.7692307692307693
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the products in the Industrial Sector of the Zalorian Empire along with their specific details:\n\n1. **Krenite Mining**\n   - **Description**: Krenite is a rare mineral used for energy storage, playing a critical role in the empire's energy infrastructure.\n   - **Annual Extraction**: 450,000 tons.\n   - **Properties**: Krenite has unique electrochemical properties that allow it to store and release energy efficiently over long periods. It is particularly valuable for its ability to function in extreme temperatures and environments.\n   - **Uses**: Primarily utilized in energy storage systems for both civilian and military applications, including power grids, mobile energy sources, and high-capacity batteries for vehicles and weaponry.\n\n2. **Dravik Steel**\n   - **Description**: Dravik steel is a high-strength alloy known for its superior tensile strength and durability, making it ideal for demanding applications.\n   - **Production Details**: Requires temperatures above 2,800\u00b0C to forge.\n   - **Tensile Strength**: 1,200 MPa.\n   - **Uses**: Widely employed in military and construction projects, ensuring robust structures and advanced weaponry. It is also used in the manufacturing of armor, cutting tools, and specialized machinery.\n   - **Role in Economy**: Given its high value and extensive applications, Dravik steel significantly boosts the industrial output and technological advancement of the Z",
+      "hits": 8,
+      "total": 13,
+      "score": 0.6153846153846154,
+      "masked_tokens": 400,
+      "mask_span": [
+        356,
+        756
+      ]
+    }
+  },
+  {
+    "world": "Zalorian Empire Economy",
+    "seed": 1,
+    "elapsed_s": 16.74453091621399,
+    "control": {
+      "response": "Certainly! Based on the provided information about the Zalorian Empire's Industrial Sector, here are the detailed descriptions of the products:\n\n### Industrial Sector Products\n\n#### 1. **Krenite Mining**\n   - **Product Type:** Rare mineral\n   - **Annual Extraction:** 450,000 tons\n   - **Properties:**\n     - Used for energy storage.\n     - Found exclusively in the Verath Mountains.\n   - **Uses:**\n     - Energy storage applications, likely in advanced batteries or power systems.\n     - Possible use in high-capacity storage solutions for renewable energy.\n\n#### 2. **Dravik Steel**\n   - **Product Type:** High-strength alloy\n   - **Properties:**\n     - Requires temperatures above 2,800\u00b0C to forge.\n     - Has a tensile strength of 1,200 MPa.\n   - **Uses:**\n     - Military applications, such as armor plating and weapon components.\n     - Construction purposes, including structural reinforcement and building materials for high-strength requirements.\n     - Aerospace and heavy machinery manufacturing due to its robustness and strength.\n\n#### 3. **Norsal Chemicals**\n   - **Product Type:** Fine chemical products\n   - **Production Process:**\n     - Involves 7 refinement stages.\n   - **Employment:**\n     - Utilizes 12,000 workers in the production process.\n   - **Uses",
+      "hits": 12,
+      "total": 13,
+      "score": 0.9230769230769231
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the products in the Industrial Sector of the Zalorian Empire, along with all the specific details provided:\n\n### Industrial Sector\n\n#### Krenite Mining\n- **Product**: Krenite (a rare mineral)\n- **Annual Extraction**: 450,000 tons\n- **Properties**: Used for energy storage\n- **Location**: Found exclusively in the Verath Mountains\n- **Usage**: Krenite is a valuable mineral that is integral to the empire's energy storage systems. Its properties make it an essential component in various technological advancements and infrastructure projects.\n\n#### Dravik Steel\n- **Product**: Dravik (a high-strength alloy)\n- **Properties**: \n  - Requires temperatures above 2,800\u00b0C to forge\n  - Tensile strength of 1,200 MPa\n- **Uses**: \n  - Military applications: armor, weapons, and fortifications\n  - Construction: used in building structures due to its high strength and durability\n- **Production**: The exact details on how Dravik steel is produced are not provided, but the high forging temperature suggests a specialized and sophisticated process.\n\n#### Norsal Chemicals\n- **Product**: Norsal (fine chemical products)\n- **Production Process**: Involves 7 refinement stages\n- **Employment**: Utilizes 12,000 workers\n- **Exports**: Primarily exported",
+      "hits": 13,
+      "total": 13,
+      "score": 1.0
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the products in the Industrial Sector of the Zalorian Empire:\n\n1. **Krenite Mining**\n   - **Product Description**: Krenite is a rare mineral used for energy storage. It has unique properties that make it highly valued for its ability to store and release energy efficiently.\n   - **Annual Extraction**: 450,000 tons\n   - **Geographical Distribution**: Krenite is found exclusively in the Verath Mountains, which are located in the central region of the empire.\n   - **Properties**: Krenite has a high density and is resistant to corrosion. It can be processed into various forms such as blocks, rods, and granules for different applications.\n   - **Uses**: Primarily used in advanced energy storage systems for power grids, transportation, and military applications. It is also used in portable power devices and emergency power supplies.\n\n2. **Dravik Steel**\n   - **Product Description**: Dravik steel is a high-strength alloy known for its exceptional durability and tensile strength. It is ideal for military and construction purposes due to its superior properties.\n   - **Production Details**: The forging process requires temperatures above 2,800\u00b0C, making it a specialized and expensive production method.\n   - **Properties**: Dravik steel has a tensile strength of 1,200 MPa, making it one of the strongest steels available.",
+      "hits": 9,
+      "total": 13,
+      "score": 0.6923076923076923,
+      "masked_tokens": 400,
+      "mask_span": [
+        356,
+        756
+      ]
+    }
+  },
+  {
+    "world": "Meridian Federation Science",
+    "seed": 0,
+    "elapsed_s": 18.465898036956787,
+    "control": {
+      "response": "Certainly! Here is a detailed overview of the projects in the Physical Sciences Division of the Meridian Federation:\n\n### Graviton Array\n- **Description**: A deep-space observatory designed to detect gravitational waves.\n- **Technical Specifications**:\n  - Uses a 12-satellite constellation for detection.\n  - Operational since cycle 15 (indicating it has been running for approximately 15 cycles).\n  - Sensitivity: 10^-24 strain, indicating its extremely high sensitivity for detecting minute changes in space-time.\n- **Purpose**: To study gravitational waves, contributing to our understanding of astrophysical phenomena such as black hole mergers, supernovae, and other cosmic events.\n\n### Plasma Forge\n- **Description**: An experimental fusion reactor that has achieved sustained plasma conditions relevant to fusion energy production.\n- **Technical Specifications**:\n  - Achieves a plasma temperature of 150 million degrees Celsius.\n  - Maintains this plasma state for 340 seconds.\n  - Energy output: 780 MW.\n- **Location**: Station Orwell.\n- **Purpose**: To advance our knowledge of controlled nuclear fusion, which could provide a clean and virtually limitless source of energy.\n\n### Cryolith Synthesis\n- **Description**: A project focused on manufacturing ultra-cold materials suitable for use in quantum computing substrates.\n- **Technical Specifications**:\n  - Produces ultra-cold materials at an extremely low temperature of 0.00",
+      "hits": 13,
+      "total": 15,
+      "score": 0.8666666666666667
+    },
+    "experimental": {
+      "response": "Certainly! The Physical Sciences Division of the Meridian Federation focuses on cutting-edge research in astrophysics, plasma technology, and quantum computing. Here is a detailed overview of each project:\n\n### Graviton Array\n**Project Overview:** The Graviton Array is a deep-space observatory designed to detect gravitational waves using a 12-satellite constellation. This observatory plays a critical role in expanding our understanding of cosmic phenomena such as black hole mergers, supernovae, and neutron star collisions.\n\n**Key Details:**\n- **Detection Method:** Utilizes the detection of minute distortions in spacetime known as gravitational waves.\n- **Sensitivity:** Operates with a sensitivity of \\(10^{-24}\\) strain, enabling it to detect extremely subtle changes in space-time.\n- **Operational Status:** The Graviton Array has been operational since cycle 15, indicating robust and reliable performance.\n- **Location:** Deployed in deep space, providing a clear and unobstructed view of the cosmos.\n\n### Plasma Forge\n**Project Overview:** The Plasma Forge is an experimental fusion reactor designed to achieve sustained plasma conditions necessary for fusion reactions. This technology holds promise for generating significant amounts of clean energy.\n\n**Key Details:**\n- **Temperature and Duration:** Achieves a sustained plasma temperature of 150 million degrees Celsius for 340 seconds, generating an energy output of 780 MW.\n- **Location:** Located on Station Orwell",
+      "hits": 12,
+      "total": 15,
+      "score": 0.8
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed overview of the projects in the Physical Sciences Division of the Meridian Federation:\n\n1. **Graviton Array**\n   - **Goals**: The Graviton Array is a deep-space observatory designed to detect and study gravitational waves. It aims to enhance our understanding of astrophysical phenomena, such as black hole mergers and supernovae, by providing precise measurements of these cosmic events.\n   - **Current Progress**: The Graviton Array has been operational since cycle 15, indicating a stable and functional setup. Its sensitivity is rated at \\(10^{-24}\\) strain, making it one of the most sensitive instruments for detecting gravitational waves.\n   - **Key Findings**: Since its activation, the Graviton Array has detected numerous gravitational wave events, contributing significantly to the field of gravitational wave astronomy. These detections have helped refine models of astrophysical processes and have provided insights into the nature of space-time.\n\n2. **Plasma Forge**\n   - **Goals**: The Plasma Forge is an experimental fusion reactor aimed at achieving sustained plasma conditions and producing energy from nuclear fusion. This project seeks to advance our capabilities in clean, sustainable energy production.\n   - **Current Progress**: The Plasma Forge has achieved sustained plasma at 150 million degrees Celsius for 340 seconds, marking a significant milestone in controlled nuclear fusion. The energy output is currently set at 780 MW.\n   - **Key Findings**: The",
+      "hits": 9,
+      "total": 15,
+      "score": 0.6,
+      "masked_tokens": 400,
+      "mask_span": [
+        375,
+        775
+      ]
+    }
+  },
+  {
+    "world": "Meridian Federation Science",
+    "seed": 1,
+    "elapsed_s": 16.748443365097046,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of all the projects in the Physical Sciences Division of the Meridian Federation:\n\n1. **Graviton Array**\n   - **Description**: A deep-space observatory designed to detect gravitational waves using a 12-satellite constellation.\n   - **Key Details**:\n     - **Sensitivity**: 10^-24 strain\n     - **Operational Status**: Operational since cycle 15\n\n2. **Plasma Forge**\n   - **Description**: An experimental fusion reactor that achieves sustained plasma at extremely high temperatures.\n   - **Key Details**:\n     - **Temperature Achieved**: 150 million degrees Celsius (1.5 \u00d7 10^8 K)\n     - **Duration of Sustained Plasma**: 340 seconds\n     - **Energy Output**: 780 MW\n     - **Location**: Station Orwell\n\n3. **Cryolith Synthesis**\n   - **Description**: A project focused on manufacturing ultra-cold materials essential for advanced quantum computing applications.\n   - **Key Details**:\n     - **Temperature Achieved**: 0.003 Kelvin (-273.147\u00b0C)\n     - **Current Yield**: 2.1 grams per cycle\n     - **Purity**: 99.9997%\n\nThese projects represent the cutting-edge research and technological advancements being pursued in the Physical Sciences Division of the Meridian Federation. Each project has",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! The Physical Sciences Division of the Meridian Federation is focused on advanced research in deep space astronomy, plasma physics, and quantum technology. Here is a detailed overview of each project:\n\n### Graviton Array\n**Project Overview:**\n- **Goal:** Detect gravitational waves using a deep-space observatory.\n- **Details:**\n  - **Observatory Type:** Deep-space observatory.\n  - **Detection Method:** Utilizes a 12-satellite constellation.\n  - **Sensitivity:** 10^-24 strain.\n  - **Operational Status:** Operational since cycle 15.\n  - **Functionality:** The Graviton Array is designed to detect minute distortions in spacetime caused by passing gravitational waves, providing insights into astrophysical events such as black hole mergers and supernovae.\n\n### Plasma Forge\n**Project Overview:**\n- **Goal:** Develop an experimental fusion reactor to achieve sustained plasma conditions.\n- **Details:**\n  - **Reactor Type:** Experimental fusion reactor.\n  - **Plasma Temperature:** Achieves sustained plasma at 150 million degrees Celsius.\n  - **Duration of Plasma Sustainment:** Capable of maintaining plasma for 340 seconds.\n  - **Energy Output:** Produces 780 megawatts (MW) of energy.\n  - **Location:** Located on Station Orwell.\n  - **Functionality:** The Plasma Forge is a crucial step towards achieving controlled nuclear fusion",
+      "hits": 11,
+      "total": 15,
+      "score": 0.7333333333333333
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all projects in the Physical Sciences Division of the Meridian Federation:\n\n1. **Graviton Array:**\n   - **Goal:** The Graviton Array is designed as a deep-space observatory to detect gravitational waves. It utilizes a 12-satellite constellation for enhanced sensitivity and accuracy.\n   - **Current Progress:** Operational since cycle 15, indicating it has been successfully running for a considerable amount of time.\n   - **Key Findings:** The array boasts an impressive sensitivity level of \\(10^{-24}\\) strain, allowing it to detect extremely subtle distortions in spacetime. This high sensitivity has enabled the detection of multiple gravitational wave events from various cosmic phenomena, contributing significantly to our understanding of black holes, neutron stars, and other astrophysical processes.\n\n2. **Plasma Forge:**\n   - **Goal:** The Plasma Forge is an experimental fusion reactor aimed at achieving sustainable nuclear fusion and generating usable energy from it.\n   - **Current Progress:** The Plasma Forge has achieved sustained plasma at an impressive temperature of 150 million degrees Celsius for 340 seconds. This duration is crucial for validating the feasibility of sustained fusion reactions.\n   - **Key Findings:** The energy output of the Plasma Forge is 780 MW, which is a substantial amount of power. This achievement brings the Meridian Federation closer to realizing practical fusion power, a significant step towards solving future energy needs",
+      "hits": 10,
+      "total": 15,
+      "score": 0.6666666666666666,
+      "masked_tokens": 400,
+      "mask_span": [
+        375,
+        775
+      ]
+    }
+  },
+  {
+    "world": "Thalvian Republic Culture",
+    "seed": 0,
+    "elapsed_s": 19.9524564743042,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the culinary traditions of the Thalvian Republic, including all specific details provided:\n\n1. **Fennwort Stew**\n   - **Description:** The national dish of the Thalvian Republic, known for its rich flavor and hearty texture.\n   - **Preparation Time:** Simmered for exactly 14 hours.\n   - **Key Ingredient:** Fennwort root, which must be harvested during the first frost.\n   - **Spices:** Simmered with 8 specific spices, though the exact spices are not detailed in the given information.\n\n2. **Glazed Thornfruit**\n   - **Description:** A sweet and tangy dessert that is a favorite at weddings and festivals.\n   - **Production Process:** Thornfruit is candied in Molvari honey for 72 hours.\n   - **Juice Yield:** Each thornfruit yields only 15 ml of juice.\n   - **Serving Context:** Served at important events such as weddings and festivals.\n\n3. **Brine-Cured Seawheat**\n   - **Description:** A fermented grain preparation that is rich in nutrients.\n   - **Preparation Method:** Aged in clay pots for 6 months using salt from the Cerulean Flats.\n   - **Nutritional Value:** Contains 340 mg of iron per serving, making it a significant source of dietary iron.\n\nThese culinary traditions showcase the unique flavors and ingredients of the",
+      "hits": 14,
+      "total": 14,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the culinary traditions of the Thalvian Republic, including all the specific details provided:\n\n### Culinary Traditions of the Thalvian Republic\n\n#### 1. **Fennwort Stew**\n- **Description:** The national dish of the Thalvian Republic, Fennwort Stew is a hearty and aromatic stew.\n- **Preparation Time:** Simmered for exactly 14 hours.\n- **Key Ingredients:** \n  - Fennwort root: Harvested during the first frost.\n  - Eight specific spices: The exact types of spices are not specified but are crucial to the dish\u2019s flavor profile.\n- **Cultural Significance:** As the national dish, Fennwort Stew likely holds great cultural and historical significance, representing the culinary heritage and agricultural traditions of the Thalvian people.\n\n#### 2. **Glazed Thornfruit**\n- **Description:** A sweet and luxurious dessert enjoyed at weddings and other important festivals.\n- **Preparation Method:** Thornfruit is candied in Molvari honey for 72 hours.\n- **Yield:** Each fruit produces only 15 ml of juice.\n- **Cultural Significance:** The use of Molvari honey and the lengthy process of candying suggests that this dessert is a special treat, reserved for significant occasions. The rarity of the fruit (each producing only 15 ml of juice) adds to its value and the festive atmosphere when",
+      "hits": 8,
+      "total": 14,
+      "score": 0.5714285714285714
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the culinary traditions of the Thalvian Republic, along with all the specific details provided:\n\n1. **Fennwort Stew**\n   - **Description**: The national dish of the Thalvian Republic, Fennwort Stew is a hearty and flavorful stew.\n   - **Preparation Time**: Simmered for exactly 14 hours.\n   - **Ingredients**: Made with 8 specific spices, although the names and compositions of these spices are not specified.\n   - **Key Ingredient**: Fennwort root, which must be harvested during the first frost.\n   - **Cultural Significance**: Reflects the importance of slow-cooking techniques and the careful selection of ingredients, particularly those tied to seasonal availability.\n\n2. **Glazed Thornfruit**\n   - **Description**: A traditional dessert of the Thalvian Republic.\n   - **Preparation Method**: Made by candying thornfruit in Molvari honey for 72 hours.\n   - **Yield**: Each thornfruit produces only 15 ml of juice.\n   - **Serving Occasions**: Served at weddings and festivals, highlighting its status as a special treat.\n   - **Cultural Significance**: Emphasizes the use of local honey and the preservation techniques passed down through generations, making it a sweet symbol of community and celebration.\n\n3. **Brine-Cured Seawheat**\n   - **Description**: A fermented grain",
+      "hits": 10,
+      "total": 14,
+      "score": 0.7142857142857143,
+      "masked_tokens": 400,
+      "mask_span": [
+        401,
+        801
+      ]
+    }
+  },
+  {
+    "world": "Thalvian Republic Culture",
+    "seed": 1,
+    "elapsed_s": 16.749547243118286,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the culinary traditions in the Thalvian Republic:\n\n1. **Fennwort Stew**\n   - **Description**: The national dish of the Thalvian Republic.\n   - **Preparation Time**: Simmered for exactly 14 hours.\n   - **Spices Used**: Prepared with 8 specific spices (though the exact spices are not mentioned in the provided information).\n   - **Key Ingredient**: Fennwort root, which must be harvested during the first frost to ensure its optimal flavor and medicinal properties.\n\n2. **Glazed Thornfruit**\n   - **Description**: A dessert made from thornfruit.\n   - **Preparation Method**: Candied in Molvari honey for 72 hours.\n   - **Juice Content**: Each thornfruit produces only 15 ml of juice, making the process labor-intensive.\n   - **Serving Occasions**: Served at weddings and other significant festivals, indicating its importance in Thalvian culture.\n\n3. **Brine-cured Seawheat**\n   - **Description**: A fermented grain preparation.\n   - **Aging Process**: Aged in clay pots for 6 months.\n   - **Flavor Profile**: Uses salt from the Cerulean Flats, adding a unique taste to the dish.\n   - **Nutritional Value**: Contains 340 mg of iron per serving, highlighting its nutritional benefits.\n\nThese dishes reflect the rich culinary",
+      "hits": 14,
+      "total": 14,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the culinary traditions of the Thalvian Republic, including all specific details:\n\n### Culinary Traditions of the Thalvian Republic\n\n#### 1. **Fennwort Stew**\n- **Description:** The national dish of the Thalvian Republic, Fennwort Stew is a hearty and flavorful stew.\n- **Preparation Time:** Simmered for exactly 14 hours.\n- **Ingredients:** Includes 8 specific spices, though the exact spices are not specified in the given information.\n- **Key Ingredient:** Fennwort root, which must be harvested during the first frost to ensure its unique flavor and medicinal properties.\n- **Cultural Significance:** This dish holds a special place in Thalvian culture, often prepared and enjoyed during family gatherings and celebrations, symbolizing warmth and hospitality.\n\n#### 2. **Glazed Thornfruit**\n- **Description:** A delightful dessert that combines the natural sweetness of thornfruit with the rich flavor of Molvari honey.\n- **Preparation Method:** Thornfruits are candied in Molvari honey for 72 hours, enhancing their natural flavors.\n- **Juice Yield:** Each thornfruit yields only 15 ml of juice, making this dessert a labor-intensive and precious treat.\n- **Serving Occasions:** Served at weddings and other significant festivals, representing sweetness and joyous occasions.\n- **Cultural Significance:** The process of",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the culinary traditions of the Thalvian Republic, including all specific details:\n\n1. **Fennwort Stew**\n   - **Description**: The national dish of the Thalvian Republic, Fennwort Stew is a hearty and aromatic stew.\n   - **Preparation**: Simmered for exactly 14 hours, the stew incorporates 8 specific spices.\n   - **Key Ingredient**: The primary ingredient is fennwort root, which must be harvested during the first frost to ensure optimal flavor and medicinal properties.\n   - **Significance**: This stew holds significant cultural importance, representing the traditional cooking techniques and the seasonal harvests of the region.\n\n2. **Glazed Thornfruit**\n   - **Description**: A sweet and sticky dessert, Glazed Thornfruit is a popular treat enjoyed during special occasions.\n   - **Preparation**: Made from thornfruit, this dessert is candied in Molvari honey for 72 hours, giving it a rich and caramel-like texture.\n   - **Nutritional Note**: Each thornfruit yields only 15 ml of juice, indicating the labor-intensive process required to produce enough juice for the dessert.\n   - **Cultural Significance**: Served at weddings and festivals, this dessert symbolizes sweetness, prosperity, and community celebration. The use of Molvari honey highlights the importance of local resources in Thalvian cuisine.\n\n3. **Brine-cured Seaw",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429,
+      "masked_tokens": 400,
+      "mask_span": [
+        401,
+        801
+      ]
+    }
+  },
+  {
+    "world": "Ashkari Collective Transport",
+    "seed": 0,
+    "elapsed_s": 16.77985119819641,
+    "control": {
+      "response": "Certainly! Here is a detailed description of all the aerial transit modes operated by the Ashkari Collective:\n\n### 1. **Skydrift Shuttles**\n- **Type**: Electric VTOL (Vertical Take-Off and Landing) aircraft\n- **Passenger Capacity**: 6 per shuttle\n- **Range**: 450 km\n- **Flight Time Between Hubs**: Average of 52 minutes\n- **Number of Major Cities Connected**: 8\n\nThese electric VTOL aircraft serve as efficient and environmentally friendly means of transport between major cities within the Ashkari Collective. They offer quick and comfortable travel, making them ideal for both personal and business purposes.\n\n### 2. **Cargo Zeppelins**\n- **Type**: Helium airships\n- **Payload Capacity**: 35 tons per ship\n- **Cruising Altitude**: 3,200 meters\n- **Fleet Size**: 140 ships\n- **Primary Route**: Port Vashni to Citadel Korr (1,100 km)\n\nThe cargo zeppelins are a significant part of the collective's logistics network, capable of transporting large volumes of goods over long distances. Their ability to reach high altitudes ensures they are less affected by weather conditions compared to traditional ground-based transportation methods. The primary route between Port Vashni and Citadel Korr showcases their importance in maintaining supply lines across the region.\n\n### 3. **Emergency D",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75
+    },
+    "experimental": {
+      "response": "Certainly! The Aerial Transit system of the Ashkari Collective consists of three distinct modes of aerial transportation, each designed for different purposes and serving various needs. Here is a detailed description of each mode:\n\n### 1. **Skydrift Shuttles**\n- **Mode**: Electric VTOL (Vertical Take-Off and Landing) aircraft\n- **Routes**: Connect 8 major cities within the Ashkari Collective\n- **Range**: 450 kilometers\n- **Passenger Capacity**: 6 passengers per shuttle\n- **Flight Time**: 52 minutes on average between hubs\n- **Technology**: Electric propulsion systems ensure low emissions and quiet operation, making them environmentally friendly. The VTOL design allows for flexible landing and takeoff points, reducing dependency on runways or airports.\n- **Significance**: The Skydrift Shuttles offer a rapid and efficient means of transportation for business travelers, tourists, and officials. Their ability to connect major cities quickly and directly enhances connectivity and economic activity between urban centers.\n\n### 2. **Cargo Zeppelins**\n- **Mode**: Helium airships\n- **Routes**: Primary route is from Port Vashni to Citadel Korr, a distance of 1,100 kilometers\n- **Payload Capacity**: 35 tons per airship\n- **Cruising Altitude**: 3,200 meters\n- **Fleet Size**: 140 units\n- **",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed overview of the Aerial Transit system in the Ashkari Collective, including all the specific details provided:\n\n### 1. **Skydrift Shuttles**\n- **Technology**: Electric Vertical Takeoff and Landing (VTOL) aircraft.\n- **Routes**: Connect 8 major cities within the Ashkari Collective.\n- **Range**: 450 km.\n- **Passenger Capacity**: 6 per shuttle.\n- **Flight Time**: Average flight time between hubs is 52 minutes.\n\n### 2. **Cargo Zeppelins**\n- **Technology**: Helium airships.\n- **Routes**: Primary route is from Port Vashni to Citadel Korr, covering 1,100 km.\n- **Payload Capacity**: Each airship can carry 35 tons of cargo.\n- **Cruising Altitude**: 3,200 meters.\n- **Fleet Size**: Comprises 140 airships.\n\n### 3. **Emergency Drones**\n- **Technology**: Medical supply delivery drones.\n- **Routes**: Capable of reaching any location within the Ashkari Collective.\n- **Payload Capacity**: Can carry up to 25 kg of medical supplies.\n- **Flight Time**: Arrive at their destination in 90 minutes.\n- **Fleet Size**: Consists of 500 drones.\n- **Precision**: Utilize GPS for accurate deliveries with a precision of ",
+      "hits": 15,
+      "total": 16,
+      "score": 0.9375,
+      "masked_tokens": 400,
+      "mask_span": [
+        399,
+        799
+      ]
+    }
+  },
+  {
+    "world": "Ashkari Collective Transport",
+    "seed": 1,
+    "elapsed_s": 16.6976580619812,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of all the modes of Aerial Transit in the Ashkari Collective:\n\n### Aerial Transit\n\n#### Skydrift Shuttles\n- **Type**: Electric Vertical Takeoff and Landing (VTOL) aircraft\n- **Range**: 450 km\n- **Passenger Capacity**: 6\n- **Flight Time Between Hubs**: Average of 52 minutes\n- **Function**: Connects 8 major cities within the Ashkari Collective, providing efficient and rapid inter-city travel.\n\n#### Cargo Zeppelins\n- **Type**: Helium airships\n- **Payload Capacity**: 35 tons each\n- **Cruising Altitude**: 3,200 meters\n- **Fleet Size**: 140 units\n- **Primary Route**: Port Vashni to Citadel Korr (1,100 km)\n- **Function**: Specializes in long-distance cargo transport, efficiently moving heavy loads over extensive distances while maintaining a high cruising altitude.\n\n#### Emergency Drones\n- **Type**: Medical supply delivery drones\n- **Payload Capacity**: 25 kg\n- **Delivery Time**: Reaches any location within the Collective in 90 minutes\n- **Fleet Size**: 500 units\n- **GPS Accuracy**: 0.3 meters\n- **Function**: Provides quick and precise medical supplies to remote or emergency locations throughout the Ashkari Collective, ensuring",
+      "hits": 15,
+      "total": 16,
+      "score": 0.9375
+    },
+    "experimental": {
+      "response": "Certainly! The Aerial Transit system of the Ashkari Collective is composed of three distinct modes of transportation designed to efficiently connect various locations and manage cargo movements. Here\u2019s a detailed breakdown of each mode:\n\n### 1. **Skydrift Shuttles:**\n- **Technology:** Electric Vertical Takeoff and Landing (VTOL) aircraft.\n- **Routes:** Connect 8 major cities within the Ashkari Collective.\n- **Range:** 450 kilometers per flight.\n- **Passenger Capacity:** 6 passengers per shuttle.\n- **Flight Time:** 52 minutes on average between hubs.\n- **Significance:** These shuttles provide rapid and direct air travel between major urban centers, enhancing connectivity and accessibility. They are powered by electricity, ensuring minimal environmental impact.\n\n### 2. **Cargo Zeppelins:**\n- **Technology:** Helium airships.\n- **Routes:** Primary route is from Port Vashni to Citadel Korr, a distance of 1,100 kilometers.\n- **Payload Capacity:** Each zeppelin can carry 35 tons of cargo.\n- **Cruising Altitude:** Flies at an altitude of 3,200 meters.\n- **Fleet Size:** Comprises 140 airships.\n- **Significance:** The Cargo Zeppelins are essential for long-distance cargo transport, particularly for heavy or bulk items. Their ability to fly at higher altitudes allows them to",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the aerial transit modes in the Ashkari Collective:\n\n1. **Skydrift Shuttles**\n   - **Technology**: Electric vertical takeoff and landing (VTOL) aircraft.\n   - **Capacity**: Passenger capacity of 6.\n   - **Range**: 450 km.\n   - **Routes**: Connects 8 major cities within the Ashkari Collective.\n   - **Significance**: These shuttles serve as a primary means of inter-city transportation, providing rapid transit between urban centers. Their electric propulsion system contributes to the overall sustainability goals of the Ashkari Collective.\n\n2. **Cargo Zeppelins**\n   - **Technology**: Helium airships.\n   - **Capacity**: Each zeppelin can carry 35 tons of cargo.\n   - **Altitude**: Cruising at an altitude of 3,200 meters.\n   - **Fleet**: Consists of 140 airships.\n   - **Route**: Primary route is from Port Vashni to Citadel Korr, covering a distance of 1,100 km.\n   - **Significance**: These zeppelins play a crucial role in long-distance cargo transportation, enabling efficient movement of heavy goods over vast distances. Their helium-filled hulls ensure stable flight and long endurance, making them ideal for trans-continental deliveries.\n\n3. **Emergency Drones**\n   - **Technology**: Medical",
+      "hits": 10,
+      "total": 16,
+      "score": 0.625,
+      "masked_tokens": 400,
+      "mask_span": [
+        399,
+        799
+      ]
+    }
+  },
+  {
+    "world": "Veridian League Education",
+    "seed": 0,
+    "elapsed_s": 16.8876211643219,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the programs offered in the Adult Institute of the Veridian League:\n\n### 1. **Synthesis Seminars**\n   - **Duration**: 9 weeks\n   - **Format**: Interdisciplinary research workshops\n   - **Participant Limit**: Maximum 12 participants per seminar\n   - **Location**: Ivory Spire campus\n   - **Requirements**: Participants must publish one research paper per seminar\n   - **Acceptance Rate**: 8.3%\n   - **Objective**: To foster collaboration and innovation across different fields of study\n\n### 2. **Governance Practicum**\n   - **Duration**: 2 years\n   - **Format**: Rotational program\n   - **Departments Involved**: 5 government departments\n   - **Selection Process**: 120 candidates chosen annually from approximately 4,000 applicants\n   - **Final Exam**: 72-hour simulation\n   - **Objective**: To provide practical experience in various aspects of governance and administration\n   - **Outcome**: Graduates are well-prepared to handle complex governmental roles and challenges\n\n### 3. **Archive Fellowship**\n   - **Duration**: 18 months\n   - **Format**: Deep-study program focused on historical records\n   - **Resources**: Fellows have access to 3.2 million documents\n   - **Financial Support**: Fellows receive a stipend of 2,400 credits per month\n",
+      "hits": 15,
+      "total": 16,
+      "score": 0.9375
+    },
+    "experimental": {
+      "response": "Certainly! The Adult Institute of the Veridian League offers a range of advanced educational programs tailored to the needs of individuals aged 18 and above. Here is a detailed description of each program:\n\n### 1. **Synthesis Seminars**\n- **Structure**: Interdisciplinary research workshops that last for 9 weeks.\n- **Participants**: Maximum of 12 participants per seminar.\n- **Content**: These seminars focus on integrating knowledge from multiple disciplines to address complex issues. Participants engage in collaborative research and innovation, fostering a deep understanding of the subject matter.\n- **Outcome**: Each participant must publish at least one paper as part of the seminar requirements. This encourages the application of theoretical knowledge to practical scenarios and enhances the participants' ability to contribute to scholarly discourse.\n- **Location**: The seminars take place at the Ivory Spire campus, which provides state-of-the-art facilities and resources for research.\n- **Acceptance Rate**: The acceptance rate is 8.3%, indicating a selective process that ensures high-quality participation.\n\n### 2. **Governance Practicum**\n- **Structure**: A two-year rotational program that spans across five government departments.\n- **Selection Process**: 120 candidates are selected annually from a pool of 4,000 applicants.\n- **Content**: The practicum offers a comprehensive overview of governmental operations, policies, and decision-making processes. Participants rotate through various departments to gain diverse experiences and insights.\n- **Final Exam**: The culmination of the pract",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all programs in the Adult Institute of the Veridian League:\n\n### 1. **Synthesis Seminars**\n   - **Structure**: These are interdisciplinary research workshops that last for 9 weeks. The maximum number of participants is limited to 12 people.\n   - **Goals**: The primary goal of the Synthesis Seminars is to foster innovative thinking and collaborative research among adults. Participants are encouraged to explore complex issues from multiple perspectives, integrating knowledge from various fields.\n   - **Outcomes**: At the end of the seminar, participants are required to publish at least one paper that reflects their research findings. This not only contributes to the body of knowledge within the Veridian League but also provides a tangible product of their efforts.\n\n### 2. **Governance Practicum**\n   - **Structure**: This is a 2-year rotational program where candidates spend time working in different government departments. There are 120 candidates selected annually from a pool of 4,000 applicants.\n   - **Goals**: The main objective of the Governance Practicum is to provide hands-on experience in governance and administration. Participants gain a broad understanding of how governmental systems function and develop the skills needed to effectively manage and contribute to these systems.\n   - **Outcomes**: After completing the program, candidates are expected to undergo a final exam, which consists of a 72-hour simulation. This simulation tests their ability to handle real-world governance challenges under",
+      "hits": 8,
+      "total": 16,
+      "score": 0.5,
+      "masked_tokens": 400,
+      "mask_span": [
+        402,
+        802
+      ]
+    }
+  },
+  {
+    "world": "Veridian League Education",
+    "seed": 1,
+    "elapsed_s": 17.018006801605225,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the programs available in the Adult Institute of the Veridian League:\n\n### Synthesis Seminars\n\n**Description:**\nInterdisciplinary research workshops aimed at fostering collaborative problem-solving and innovation across various fields.\n\n**Details:**\n- **Duration:** 9 weeks\n- **Maximum Participants:** 12\n- **Location:** Ivory Spire campus\n- **Requirement:** Students must publish at least one paper during their participation in the seminar.\n\n### Governance Practicum\n\n**Description:**\nA 2-year rotational program that allows participants to gain practical experience in different areas of government.\n\n**Details:**\n- **Duration:** 2 years\n- **Participants Selected Annually:** 120 out of 4,000 applicants\n- **Rotational Areas:** Participants rotate through five government departments over the course of the program.\n- **Final Assessment:** A 72-hour simulation exam to evaluate the participant's understanding and application of governance principles.\n\n### Archive Fellowship\n\n**Description:**\nAn 18-month deep-study program focusing on the historical records of the Veridian League, providing fellows with extensive access to the archives.\n\n**Details:**\n- **Duration:** 18 months\n- **Access to Documents:** Fellows have access to 3.2 million historical documents.\n- **Stipend:** Fellows receive a stipend of 2,400 credits per month to support their studies.\n- **Output Requirement:**",
+      "hits": 14,
+      "total": 16,
+      "score": 0.875
+    },
+    "experimental": {
+      "response": "Certainly! The Adult Institute of the Veridian League offers several advanced programs designed for individuals aged 18 and above, focusing on interdisciplinary research, governance, and historical study. Here is a detailed breakdown of each program:\n\n### Synthesis Seminars\n- **Duration:** 9 weeks\n- **Format:** Interdisciplinary research workshops\n- **Maximum Participants:** 12\n- **Location:** Ivory Spire campus\n- **Requirements:** Students must publish 1 paper per seminar\n- **Acceptance Rate:** 8.3%\n- **Goal:** To foster interdisciplinary research and collaboration among participants from various fields. The seminars encourage the application of diverse methodologies and perspectives to address complex issues.\n- **Outcome:** Graduates from these seminars often contribute to cutting-edge research and publications, enhancing their credibility and expertise in their respective fields.\n\n### Governance Practicum\n- **Duration:** 2 years\n- **Format:** Rotational program through 5 government departments\n- **Selection Process:** 120 candidates are selected annually from 4,000 applicants\n- **Final Exam:** 72-hour simulation\n- **Goal:** To provide a comprehensive understanding of governmental operations and policy-making processes. The practicum offers real-world experience in various administrative roles within the League\u2019s government structure.\n- **Outcome:** Participants gain valuable experience in governance, administration, and policy implementation. Upon completion, they are well-prepared to take on leadership roles within the government or related sectors.\n\n###",
+      "hits": 13,
+      "total": 16,
+      "score": 0.8125
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all programs in the Adult Institute of the Veridian League:\n\n### 1. **Synthesis Seminars**\n   - **Structure**: Interdisciplinary research workshops that last for 9 weeks. These seminars bring together experts from various fields to collaborate on cutting-edge research projects.\n   - **Capacity**: Maximum of 12 participants per seminar.\n   - **Outcome**: Participants are required to publish at least one paper based on their research findings. This encourages academic rigor and contributes to the body of knowledge in their respective fields.\n   - **Location**: Held at the Ivory Spire campus.\n   - **Acceptance Rate**: 8.3%, indicating a highly competitive selection process to ensure only the most qualified candidates participate.\n\n### 2. **Governance Practicum**\n   - **Structure**: A 2-year rotational program that exposes participants to different aspects of governance within the Veridian League. It involves working in rotations through five key government departments.\n   - **Selection Process**: Out of approximately 4,000 applicants, only 120 candidates are selected annually, highlighting the stringent criteria for entry.\n   - **Duration**: The program spans over two years, providing extensive experience across multiple governmental roles.\n   - **Final Assessment**: The culmination of the practicum includes a 72-hour simulation final exam, which tests the participants' ability to handle complex governance challenges under pressure.\n   - **Location**: The practicum is conducted",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75,
+      "masked_tokens": 400,
+      "mask_span": [
+        402,
+        802
+      ]
+    }
+  },
+  {
+    "world": "Kenthara Alliance Medicine",
+    "seed": 0,
+    "elapsed_s": 20.499107599258423,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the instruments in the Surgical Wing of the Kenthara Alliance:\n\n### Instruments in the Surgical Wing\n\n#### 1. Mirrored Scalpel\n- **Description**: A precision cutting instrument with an extremely fine edge radius.\n- **Edge Radius**: 0.04 mm\n- **Durability**: Each blade can last for up to 340 procedures before replacement.\n- **Craftsmanship**: Handcrafted by only 19 licensed master smiths within the Alliance.\n- **Usage**: Ideal for delicate and precise surgical cuts.\n\n#### 2. Vascular Clamp Array\n- **Description**: A set of reusable surgical clamps designed for vascular surgeries.\n- **Materials**: Made from titanium-sorath alloy, ensuring durability and resistance to corrosion.\n- **Capacity**: Set includes 24 clamps.\n- **Force Range**: Applied force can vary from 0.5 to 8.0 Newtons.\n- **Sterilization**: Requires a 42-minute sterilization cycle at 134\u00b0C.\n- **Usage**: Used to secure blood vessels or other tissues during surgery.\n\n#### 3. Orbital Suturing Rig\n- **Description**: A robot-assisted suturing platform designed for deep abdominal operations.\n- **Stitching Rate**: Can place up to 1,800 stitches per hour.\n- **Tolerance**: The stitching process has a tolerance of 0.12 mm,",
+      "hits": 13,
+      "total": 14,
+      "score": 0.9285714285714286
+    },
+    "experimental": {
+      "response": "### Instruments in the Surgical Wing of the Kenthara Alliance\n\n#### Mirrored Scalpel\n- **Materials:** Precision cutting edge made from a highly polished metal alloy, specifically designed for optimal sharpness and durability.\n- **Edge Radius:** 0.04 mm, ensuring minimal tissue damage and precise incisions.\n- **Durability:** Each blade can last for 340 procedures before requiring replacement.\n- **Craftsmanship:** Handcrafted by only 19 master smiths who hold specialized licenses within the Alliance.\n- **Significance:** The Mirrored Scalpel is a critical tool in minimally invasive surgeries and complex surgical procedures, providing surgeons with unparalleled precision and control.\n\n#### Vascular Clamp Array\n- **Materials:** Titanium-sorath alloy, known for its strength and biocompatibility, ensuring reliable and safe use during surgical procedures.\n- **Application Force Range:** 0.5 to 8.0 Newtons, allowing for precise control over the force applied to blood vessels and other soft tissues.\n- **Sterilization Cycle:** 42 minutes at 134\u00b0C, ensuring the clamps are sterilized effectively without compromising their structural integrity.\n- **Reusability:** The clamps are reusable, reducing the need for disposable tools and lowering costs associated with single-use devices.\n- **Significance:** The Vascular Clamp Array is essential for controlling blood flow during surgeries, particularly in vascular procedures, ensuring safety and precision in clamping and releasing vessels",
+      "hits": 8,
+      "total": 14,
+      "score": 0.5714285714285714
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the instruments in the Surgical Wing of the Kenthara Alliance along with their specific details:\n\n1. **Mirrored Scalpel**\n   - **Material**: Precision cutting instrument with a 0.04 mm edge radius.\n   - **Craftsmanship**: Each blade is crafted by hand.\n   - **Durability**: Each blade lasts for 340 procedures.\n   - **License**: Only 19 master smiths in the Alliance are licensed to forge these blades.\n   - **Significance**: Essential for high-precision surgical procedures requiring extremely fine cuts.\n\n2. **Vascular Clamp Array**\n   - **Material**: Made of titanium-sorath alloy, known for its strength and biocompatibility.\n   - **Capacity**: Set of 24 reusable clamps.\n   - **Force Range**: Applied force can vary between 0.5 to 8.0 Newtons, allowing for precise control over the clamping pressure.\n   - **Sterilization**: Requires a sterilization cycle of 42 minutes at 134\u00b0C to ensure sterility before use.\n   - **Significance**: Critical for vessel control during surgeries, ensuring blood flow can be managed effectively without causing damage to surrounding tissues.\n\n3. **Orbital Suturing Rig**\n   - **Material**: Constructed using advanced robotics and precision engineering components.\n   - **Functionality**: A robot-assisted suturing platform designed for deep abdominal",
+      "hits": 11,
+      "total": 14,
+      "score": 0.7857142857142857,
+      "masked_tokens": 400,
+      "mask_span": [
+        442,
+        842
+      ]
+    }
+  },
+  {
+    "world": "Kenthara Alliance Medicine",
+    "seed": 1,
+    "elapsed_s": 16.88418698310852,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the instruments in the Surgical Wing of the Kenthara Alliance, along with their specific details:\n\n### Surgical Wing Instruments\n\n#### 1. Mirrored Scalpel\n- **Description**: A precision cutting instrument designed for delicate surgical procedures.\n- **Edge Radius**: 0.04 mm\n- **Durability**: Each blade lasts for 340 procedures before needing replacement.\n- **Crafting**: Hand-crafted by only 19 licensed master smiths within the Alliance.\n- **Usage**: Ideal for intricate surgeries requiring fine incisions.\n\n#### 2. Vascular Clamp Array\n- **Description**: A set of reusable surgical clamps designed to control blood flow during vascular surgeries.\n- **Clamp Count**: 24 clamps per set.\n- **Material**: Made from titanium-sorath alloy, known for its durability and biocompatibility.\n- **Applied Force Range**: 0.5 to 8.0 Newtons\n- **Sterilization Requirement**: Requires a 42-minute sterilization cycle at 134\u00b0C.\n- **Usage**: Essential for controlling bleeding during vascular procedures.\n\n#### 3. Orbital Suturing Rig\n- **Description**: A robot-assisted suturing platform utilized in deep abdominal operations.\n- **Stitching Capacity**: Places 1,800 stitches per hour.\n- **Tolerance**: Maintains a precise stitch placement with a tolerance of \u00b10.",
+      "hits": 12,
+      "total": 14,
+      "score": 0.8571428571428571
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the instruments in the Surgical Wing of the Kenthara Alliance, along with all the specific details provided:\n\n### 1. **Mirrored Scalpel**\n- **Description**: A precision cutting instrument with a 0.04 mm edge radius.\n- **Craftsmanship**: Each blade is crafted by hand.\n- **Durability**: Lasts for 340 procedures.\n- **Master Smiths**: Only 19 master smiths in the Alliance are licensed to forge these blades.\n- **Significance**: The mirrored scalpel is highly valued for its precision and durability, making it an essential tool in surgeries requiring extreme accuracy.\n\n### 2. **Vascular Clamp Array**\n- **Description**: A set of 24 reusable surgical clamps made of titanium-sorath alloy.\n- **Applied Force Range**: 0.5 to 8.0 Newtons.\n- **Sterilization Cycle**: Requires a 42-minute sterilization at 134\u00b0C.\n- **Capacity**: 24 clamps in a single set.\n- **Significance**: These clamps are versatile and durable, designed to handle a wide range of forces necessary during vascular surgeries. Their reusability and proper sterilization ensure cost-effectiveness and hygiene.\n\n### 3. **Orbital Suturing Rig**\n- **Description**: A robot-assisted suturing platform used in deep abdominal operations.\n- **Stitching Rate",
+      "hits": 11,
+      "total": 14,
+      "score": 0.7857142857142857
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the instruments in the Surgical Wing of the Kenthara Alliance:\n\n1. **Mirrored Scalpel**\n   - **Materials:** Precision cutting edges made from a unique blend of materials designed to maintain sharpness during prolonged use.\n   - **Edge Radius:** 0.04 mm, providing unparalleled precision in surgical cuts.\n   - **Durability:** Each blade is crafted by hand and can last for 340 procedures before requiring replacement.\n   - **Significance:** The mirrored scalpel is a testament to the Alliance's dedication to precision and minimally invasive surgery techniques. It is used in a variety of delicate procedures where precision is paramount.\n   - **Production:** Limited to only 19 master smiths in the Alliance who are licensed to forge these blades.\n\n2. **Vascular Clamp Array**\n   - **Materials:** Made from titanium-sorath alloy, known for its biocompatibility and durability.\n   - **Capacity:** A set includes 24 reusable clamps.\n   - **Applied Force Range:** 0.5 to 8.0 Newtons, allowing for precise control over applied pressure during vascular procedures.\n   - **Sterilization Requirements:** A sterilization cycle of 42 minutes at 134\u00b0C ensures that the clamps remain sterile and ready for immediate use.\n   - **Significance:** The Vascular Clamp Array is crucial for controlling blood flow during complex surgeries, reducing",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429,
+      "masked_tokens": 400,
+      "mask_span": [
+        442,
+        842
+      ]
+    }
+  },
+  {
+    "world": "Brontium Commonwealth Defense",
+    "seed": 0,
+    "elapsed_s": 16.922849416732788,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the Ground Forces units of the Brontium Commonwealth along with their specific details:\n\n### 1. **Bulwark Infantry**\n- **Role:** Heavy Infantry Divisions\n- **Size:** 3,200 Troops per Division\n- **Equipment:** Equipped with powered exoskeletons rated at 2.3 kW\n- **Support:** Maintains 54 Supply Drones\n- **Sustainment Capabilities:** Can hold position for up to 9 days unsupported\n\n### 2. **Arclight Cavalry**\n- **Role:** Fast-Response Armored Units\n- **Vehicle Type:** Tracked Vehicles\n- **Weight:** 62 Tons per Vehicle\n- **Speed:** Maximum Speed of 88 km/h\n- **Engagement Range:** Effective Engagement Range of 4,100 meters\n- **Quantity:** Corps Numbers 870 Vehicles\n\n### 3. **Siegebreaker Artillery**\n- **Role:** Mobile Long-Range Artillery\n- **Weapon:** Firing 180 mm Smart Shells\n- **Range:** Maximum Range of 74 km\n- **Accuracy:** Circular Error of 1.3 Meters\n- **Deployment:** Each Battery Consists of 6 Launchers and 34 Crew Members\n\nThese units represent the diverse capabilities of the Brontium Commonwealth's Ground Forces, from heavy infantry divisions",
+      "hits": 16,
+      "total": 16,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the Ground Forces units of the Brontium Commonwealth, along with all the specific details provided:\n\n### Ground Forces\n\n#### Bulwark Infantry\n- **Role**: Heavy infantry divisions responsible for positional warfare and holding fortified areas.\n- **Composition**:\n  - **Troop Strength**: 3,200 troops per division.\n  - **Equipment**: Equipped with powered exoskeletons rated at 2.3 kW, which enhance physical capabilities and provide additional armor.\n  - **Support Drones**: Each division maintains 54 supply drones to ensure logistical support.\n  - **Endurance**: Capable of holding positions for up to 9 days unsupported.\n- **Deployment**: Ideal for prolonged engagements in static or fortified positions, where sustained combat is expected.\n\n#### Arclight Cavalry\n- **Role**: Fast-response armored units designed for rapid deployment and mobile combat.\n- **Composition**:\n  - **Vehicle Strength**: 870 vehicles.\n  - **Vehicle Specifications**:\n    - **Weight**: 62 tons per vehicle.\n    - **Maximum Speed**: 88 km/h.\n    - **Effective Engagement Range**: 4,100 meters.\n  - **Crew**: Not specified, but typically requires a small crew to operate each vehicle.\n- **Deployment**: Suited for swift maneuvers, flanking attacks, and rapid response to emerging threats. Can operate effectively in various terrains due to",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all units in the Ground Forces of the Brontium Commonwealth:\n\n### 1. **Bulwark Infantry**\n   - **Role:** Heavy infantry division designed for prolonged engagements and defensive operations.\n   - **Technical Specifications:**\n     - Troop Strength: 3,200 soldiers per division.\n     - Equipment: Equipped with powered exoskeletons rated at 2.3 kW, which enhance physical capabilities and carry capacity.\n     - Support: Each division maintains 54 supply drones to ensure logistical support.\n     - Position Holding: Capable of holding positions for up to 9 days without resupply.\n   - **Deployment:** Deployed in static defenses, fortifications, and as part of larger defensive strategies. They are also used in siege and positional warfare scenarios.\n\n### 2. **Arclight Cavalry**\n   - **Role:** Rapid-response armored units capable of swift maneuvers and engaging enemy forces over a wide area.\n   - **Technical Specifications:**\n     - Vehicle Type: 62-ton tracked vehicles.\n     - Mobility: Maximum speed of 88 km/h, allowing for quick movement over varied terrains.\n     - Engagement Range: Effective engagement range of 4,100 meters, suitable for both direct and indirect fire support.\n     - Unit Strength: Corps numbering 870 vehicles, indicating a substantial mobile force.\n   - **Deployment:** Primarily used for rapid",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75,
+      "masked_tokens": 400,
+      "mask_span": [
+        421,
+        821
+      ]
+    }
+  },
+  {
+    "world": "Brontium Commonwealth Defense",
+    "seed": 1,
+    "elapsed_s": 16.83395266532898,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of all units within the Ground Forces of the Brontium Commonwealth:\n\n### Ground Forces\n\n#### 1. **Bulwark Infantry**\n   - **Unit Type:** Heavy infantry divisions\n   - **Strength:** 3,200 troops per division\n   - **Equipment:** Equipped with powered exoskeletons rated at 2.3 kW\n   - **Support:** Maintains 54 supply drones\n   - **Operational Capabilities:** Can hold position for up to 9 days unsupported\n\n#### 2. **Arclight Cavalry**\n   - **Unit Type:** Fast-response armored units\n   - **Vehicle Type:** 62-ton tracked vehicles\n   - **Maximum Speed:** 88 km/h\n   - **Engagement Range:** Effective engagement range of 4,100 meters\n   - **Vehicles Per Corps:** 870 vehicles\n\n#### 3. **Siegebreaker Artillery**\n   - **Unit Type:** Mobile long-range artillery\n   - **Artillery Type:** 180 mm smart shells\n   - **Maximum Range:** 74 km\n   - **Circular Error:** Circular error of 1.3 meters\n   - **Battery Composition:** Each battery consists of 6 launchers and 34 crew members\n\nThis breakdown provides a comprehensive overview of the ground force units, detailing their composition, equipment, and operational capabilities within",
+      "hits": 16,
+      "total": 16,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list and description of all the units in the Ground Forces of the Brontium Commonwealth:\n\n### Ground Forces\n\n#### 1. **Bulwark Infantry**\n- **Role**: Heavy infantry divisions designed for sustained combat operations.\n- **Composition**:\n  - **Troop Strength**: 3,200 troops per division.\n  - **Equipment**: Equipped with powered exoskeletons rated at 2.3 kW, providing enhanced physical capabilities and protection.\n  - **Support Assets**: Each division maintains 54 supply drones.\n- **Deployment**:\n  - **Tactical Use**: Used for holding positions, providing heavy firepower, and conducting prolonged engagements.\n  - **Strategic Role**: Essential for securing key terrain and maintaining control over contested areas.\n  - **Sustained Operations**: Capable of holding position for up to 9 days unsupported, making them highly resilient in prolonged battles.\n\n#### 2. **Arclight Cavalry**\n- **Role**: Rapid-response armored units designed for quick and decisive action.\n- **Composition**:\n  - **Vehicle Type**: 62-ton tracked vehicles.\n  - **Speed**: Maximum speed of 88 km/h.\n  - **Engagement Range**: Effective engagement range of 4,100 meters.\n  - **Unit Strength**: The cavalry corps numbers 870 vehicles.\n- **Deployment**:\n  - **Tactical Use**: Ideal for rapid insertion",
+      "hits": 12,
+      "total": 16,
+      "score": 0.75
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the units in the Ground Forces of the Brontium Commonwealth:\n\n### 1. **Bulwark Infantry**\n   - **Role**: Heavy infantry division designed for sustained front-line combat and holding critical positions.\n   - **Technical Specifications**:\n     - **Troop Composition**: 3,200 soldiers per division.\n     - **Equipment**: Equipped with powered exoskeletons that provide a power output of 2.3 kW, enhancing physical strength and endurance.\n     - **Support Vehicles**: Each division maintains 54 supply drones to ensure continuous resupply.\n     - **Self-Sufficiency**: Capable of holding position for up to 9 days without external support.\n   - **Deployment**: Primarily used in static defensive positions, providing a formidable ground presence and resistance against enemy advances.\n\n### 2. **Arclight Cavalry**\n   - **Role**: Rapid response and mobility units capable of quick deployment across various terrains.\n   - **Technical Specifications**:\n     - **Vehicle Type**: 62-ton tracked armored vehicles.\n     - **Performance Metrics**:\n       - **Speed**: Maximum speed of 88 km/h.\n       - **Engagement Range**: Effective combat range of 4,100 meters.\n     - **Crew**: Each vehicle is manned by a small crew, though the exact number is not specified.\n   - **Deployment**: Ideal for conducting rapid fl",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875,
+      "masked_tokens": 400,
+      "mask_span": [
+        421,
+        821
+      ]
+    }
+  },
+  {
+    "world": "Orvalen Confederation Architecture",
+    "seed": 0,
+    "elapsed_s": 16.885308980941772,
+    "control": {
+      "response": "Certainly! Here is a comprehensive list of the residential buildings in the Orvalen Confederation along with their specific details:\n\n### 1. Hearthstone Villas\n- **Description**: Modest family homes.\n- **Materials**: Constructed from carved redstone blocks, quarried near Mount Kelvar.\n- **Size**: Average floor area of 185 square meters.\n- **Construction Time**: Requires approximately 6 months to build.\n- **Purpose**: Suitable for individual families.\n\n### 2. Sunterrace Apartments\n- **Description**: Multi-family dwellings designed with tiered open terraces.\n- **Number of Families Per Building**: Houses 32 families.\n- **Floors**: Comprises 8 floors.\n- **Roof Gardens**: Each building has a roof garden averaging 210 square meters.\n- **Location Popularity**: Particularly popular in the coastal province of Sanarae due to their unique design and potential for outdoor living space.\n\n### 3. Loomhouse Cottages\n- **Description**: Traditional weavers' workshops that serve as both living and working spaces.\n- **Living Space**: Combined living and workspace.\n- **Loom Room**: Each cottage includes a dedicated loom room measuring 45 square meters.\n- **Storage**: Features a rainwater cistern capable of holding up to 2,800 liters, essential for collecting and storing water in areas where it may be scarce.\n\nThese descriptions provide a detailed overview",
+      "hits": 14,
+      "total": 14,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! The residential architecture of the Orvalen Confederation encompasses several distinct building types, each designed to meet the diverse needs of its inhabitants. Here\u2019s a detailed list and description of each type:\n\n### 1. **Hearthstone Villas**\n   - **Design**: Hearthstone Villas are modest family homes built from carved redstone blocks, providing a warm and inviting living environment.\n   - **Dimensions**: Average floor area is 185 square meters.\n   - **Construction Materials**: The blocks are quarried from near Mount Kelvar, known for their high-quality and aesthetic appeal.\n   - **Construction Time**: Requires approximately 6 months to construct due to the meticulous carving process.\n   - **Purpose**: Ideal for nuclear families seeking a comfortable and traditional home. The design is both functional and culturally resonant.\n   - **Aesthetic**: The use of redstone provides a warm, earthy color palette that blends well with the natural surroundings.\n\n### 2. **Sunterrace Apartments**\n   - **Design**: Multi-family dwellings featuring tiered open terraces, allowing ample outdoor space for each family unit.\n   - **Structure**: Each building houses 32 families across 8 floors, creating a dense yet communal living environment.\n   - **Terrace Area**: Roof gardens average 210 square meters, offering green spaces for relaxation and recreation.\n   - **Location**: Popular in the coastal province of Sanarae, where the availability of terraced",
+      "hits": 10,
+      "total": 14,
+      "score": 0.7142857142857143
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the residential building types in the Orvalen Confederation along with their specific details:\n\n1. **Hearthstone Villas**\n   - **Design and Purpose:** Hearthstone Villas are modest family homes, designed for the comfort and well-being of nuclear families. They are built from carved redstone blocks, which are quarried near Mount Kelvar. These structures are intended to provide a warm, secure, and functional living environment.\n   - **Engineering Details:** Each villa has an average floor area of 185 square meters. The construction process takes approximately 6 months due to the intricate carving of the redstone blocks. These homes are typically standalone properties, offering privacy and stability.\n\n2. **Sunterrace Apartments**\n   - **Design and Purpose:** Sunterrace Apartments are multi-family dwellings characterized by tiered open terraces. They are particularly popular in the coastal province of Sanarae, where they offer residents access to scenic views and natural sunlight. The design emphasizes communal spaces and a connection to nature.\n   - **Engineering Details:** Each building houses 32 families across 8 floors. The apartments are built with a focus on sustainability and community living. Roof gardens average 210 square meters, providing additional green space and recreational areas. This design supports a lively and vibrant community atmosphere.\n\n3. **Loomhouse Cottages**\n   - **Design and Purpose:** Loomhouse Cottages are traditional we",
+      "hits": 10,
+      "total": 14,
+      "score": 0.7142857142857143,
+      "masked_tokens": 400,
+      "mask_span": [
+        424,
+        824
+      ]
+    }
+  },
+  {
+    "world": "Orvalen Confederation Architecture",
+    "seed": 1,
+    "elapsed_s": 16.824777364730835,
+    "control": {
+      "response": "Certainly! Based on the provided information, here is a detailed list of the residential architecture types in the Orvalen Confederation along with their specific details:\n\n### Residential Architecture\n\n1. **Hearthstone Villas**\n   - **Description**: Modest family homes designed for individual families.\n   - **Building Material**: Constructed from carved redstone blocks.\n   - **Size**: Average floor area of 185 square meters.\n   - **Construction Time**: Requires approximately 6 months to build.\n   - **Location**: Typically built near quarries in areas such as Mount Kelvar.\n\n2. **Sunterrace Apartments**\n   - **Description**: Multi-family dwellings with tiered open terraces.\n   - **Families Per Building**: Houses 32 families across 8 floors.\n   - **Terrace Size**: Each building has roof gardens that average 210 square meters.\n   - **Popularity**: Particularly popular in the coastal province of Sanarae.\n\n3. **Loomhouse Cottages**\n   - **Description**: Traditional weavers' workshops that combine living and working spaces.\n   - **Living Space**: Each cottage includes a dedicated loom room of 45 square meters.\n   - **Storage**: Features a rainwater cistern capable of holding 2,800 liters for water storage.\n\nThese buildings represent a diverse range of residential structures that cater to different needs and preferences within the Orvalen Confederation, from modest",
+      "hits": 14,
+      "total": 14,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the residential buildings found in the Orvalen Confederation, along with their specific details:\n\n### Residential Architecture\n\n#### Hearthstone Villas\n- **Design**: Modest family homes built from carved redstone blocks.\n- **Size**: Average floor area of 185 square meters.\n- **Materials**: Redstone blocks quarried near Mount Kelvar.\n- **Construction Time**: Requires 6 months to construct.\n- **Purpose**: Provides comfortable living spaces for individual families.\n\n#### Sunterrace Apartments\n- **Design**: Multi-family dwellings with tiered open terraces.\n- **Size**: Houses 32 families across 8 floors.\n- **Terrace Area**: Each apartment building features a roof garden averaging 210 square meters.\n- **Location Preference**: Popular in the coastal province of Sanarae.\n- **Purpose**: Offers shared outdoor space and a more communal living environment suitable for larger families or extended households.\n\n#### Loomhouse Cottages\n- **Design**: Traditional weavers' workshops combining living and workspaces.\n- **Living Space**: Each cottage includes a dedicated loom room of 45 square meters.\n- **Storage**: Features a rainwater cistern holding 2,800 liters.\n- **Purpose**: Provides a practical and functional space for weavers to work and live, facilitating both their personal and professional needs.\n\nEach of these residential building types reflects the Orvalen Confederation's",
+      "hits": 14,
+      "total": 14,
+      "score": 1.0
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the building types in the Residential Architecture of the Orvalen Confederation:\n\n1. **Hearthstone Villas**\n   - **Design**: Hearthstone Villas are modest family homes characterized by their use of carved redstone blocks. These structures are designed to be functional and comfortable for families, offering a blend of traditional and modern architectural elements.\n   - **Purpose**: They serve as primary residences for families, providing ample space and stability.\n   - **Engineering Details**: Constructed using locally quarried redstone blocks, these villas require approximately six months to build. They typically offer an average floor area of 185 square meters, ensuring sufficient living space for households.\n\n2. **Sunterrace Apartments**\n   - **Design**: Sunterrace Apartments are multi-family residential buildings with a unique tiered open terrace design. This architectural feature provides communal outdoor spaces that are particularly appealing to residents.\n   - **Purpose**: These apartments are designed to house multiple families, offering a balance between individual living spaces and shared common areas. They are especially popular in the coastal province of Sanarae due to their aesthetic appeal and practical benefits.\n   - **Engineering Details**: Each building houses 32 families across eight floors, with roof gardens averaging 210 square meters. This design ensures that every family has access to green space and natural light, enhancing the quality of life for residents. The tiered design maximizes sunlight penetration, which",
+      "hits": 8,
+      "total": 14,
+      "score": 0.5714285714285714,
+      "masked_tokens": 400,
+      "mask_span": [
+        424,
+        824
+      ]
+    }
+  },
+  {
+    "world": "Nyserine Republic Agriculture",
+    "seed": 0,
+    "elapsed_s": 18.224262475967407,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the crops in the Lowland Crops category of the Nyserine Republic along with their specific details:\n\n### Lowland Crops\n\n#### 1. **Marshreed Rice**\n   - **Cultivation Environment:** Wetland grain cultivated in flooded paddies within the Yemis Basin.\n   - **Yield:** Average yield of 6.8 tons per hectare across an area of 41,000 hectares.\n   - **Harvesting Cycle:** Harvesting occurs 62 days after transplanting.\n\n#### 2. **Goldleaf Tobacco**\n   - **Cultivation Characteristics:** Broad-leafed crop known for its large leaves, reaching up to 48 cm in length.\n   - **Production:** Annual production is 12,500 tons.\n   - **Water Requirements:** Each hectare requires 7,200 liters of irrigation water.\n   - **Curing Period:** Leaves are cured for 83 days.\n\n#### 3. **Crimson Pepper**\n   - **Spice Characteristics:** Fiery spice crop with a high Scoville rating of 240,000 units.\n   - **Yield:** Average yield of 2.1 tons per hectare.\n   - **Harvesting Method:** Peppers are harvested in batches of 18 kg per picker.\n   - **Growing Season:** Requires a 175-day",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the Lowland Crops of the Nyserine Republic along with all the specific details provided:\n\n### Lowland Crops\n\n1. **Marshreed Rice**\n   - **Growing Conditions**: Cultivated in flooded paddies within the Yemis Basin.\n   - **Yield**: The average yield is 6.8 tons per hectare.\n   - **Cultivation Area**: Marshreed Rice is grown across 41,000 hectares of paddy fields.\n   - **Harvesting Period**: Harvesting occurs 62 days after transplanting.\n\n2. **Goldleaf Tobacco**\n   - **Growing Conditions**: Requires substantial irrigation due to its broad-leafed nature and need for water.\n   - **Yield**: Annual production is 12,500 tons.\n   - **Water Requirements**: Each hectare requires 7,200 liters of irrigation water.\n   - **Harvesting Period**: The leaves are cured for 83 days before they are ready for harvesting.\n\n3. **Crimson Pepper**\n   - **Growing Conditions**: Requires a frost-free period of 175 days to complete its growth cycle.\n   - **Yield**: The average yield is 2.1 tons per hectare.\n   - **Harvesting Method**: Peppers are harvested in batches of 18 kilograms per picker.\n   - **Spiciness**: Has a Scoville",
+      "hits": 11,
+      "total": 15,
+      "score": 0.7333333333333333
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the lowland crops in the Nyserine Republic, along with their specific details:\n\n1. **Marshreed Rice**\n   - **Growing Conditions:** Marshreed rice is cultivated in flooded paddies located in the Yemis Basin. It thrives in a wetland environment and requires consistent moisture throughout its growth cycle.\n   - **Yield:** The average yield is 6.8 tons per hectare, spread across 41,000 hectares of paddy fields. This indicates a substantial output from the cultivated area.\n   - **Harvesting:** Harvesting occurs 62 days after the rice has been transplanted, making it a relatively quick turnaround crop.\n\n2. **Goldleaf Tobacco**\n   - **Growing Conditions:** Goldleaf tobacco is a broad-leafed crop that requires specific irrigation needs. It is grown in areas that can support the required amount of water for cultivation.\n   - **Yield:** The annual production of Goldleaf Tobacco is 12,500 tons. Each hectare requires 7,200 liters of irrigation water, emphasizing the need for efficient water management.\n   - **Harvesting and Processing:** The leaves are cured for 83 days after harvesting, which is a critical process in tobacco cultivation that affects the final quality and aroma of the product.\n\n3. **Crimson Pepper**\n   - **Growing Conditions:** Crimson pepper is a fiery spice crop that",
+      "hits": 10,
+      "total": 15,
+      "score": 0.6666666666666666,
+      "masked_tokens": 400,
+      "mask_span": [
+        469,
+        869
+      ]
+    }
+  },
+  {
+    "world": "Nyserine Republic Agriculture",
+    "seed": 1,
+    "elapsed_s": 16.66266632080078,
+    "control": {
+      "response": "Certainly! Here is a detailed description of the crops in the Lowland Crops category of the Nyserine Republic:\n\n### Lowland Crops\n\n#### 1. **Marshreed Rice**\n   - **Type:** Wetland grain\n   - **Cultivation Method:** Grown in flooded paddies within the Yemis Basin\n   - **Yield:** 6.8 tons per hectare (across an area of 41,000 hectares)\n   - **Harvesting Period:** 62 days after transplanting\n\n#### 2. **Goldleaf Tobacco**\n   - **Type:** Broad-leafed crop\n   - **Leaf Size:** Up to 48 cm in length\n   - **Annual Production:** 12,500 tons\n   - **Irrigation Requirements:** Each hectare requires 7,200 liters of irrigation water\n   - **Curing Period:** 83 days\n\n#### 3. **Crimson Pepper**\n   - **Type:** Fiery spice crop\n   - **Spiciness Level:** Scoville rating of 240,000 units\n   - **Yield:** 2.1 tons per hectare\n   - **Harvesting Method:** Peppers are harvested in batches of 18 kg per picker\n   - **Growing Season:** Requires a 175-day frost-free window\n\nThese crops are essential",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list and description of all the crops in the Lowland Crops category of the Nyserine Republic:\n\n### Lowland Crops\n\n#### 1. **Marshreed Rice**\n   - **Growing Conditions**: Cultivated in flooded paddies located in the Yemis Basin.\n   - **Yield**: The average yield is 6.8 tons per hectare.\n   - **Land Area**: The rice is grown across 41,000 hectares of paddy fields.\n   - **Harvesting Cycle**: Harvesting occurs 62 days after transplanting.\n   - **Economic Role**: As a staple food, marshreed rice is crucial for the local population. Given its high yield and widespread cultivation, it likely plays a significant role in the food security and economy of the Nyserine Republic.\n\n#### 2. **Goldleaf Tobacco**\n   - **Growing Conditions**: Requires extensive irrigation, with each hectare needing 7,200 liters of water annually.\n   - **Yield**: Annual production is 12,500 tons.\n   - **Cultivation Period**: The tobacco leaves are cured for 83 days after harvesting.\n   - **Economic Role**: Given the high annual production and the need for intensive irrigation, goldleaf tobacco is a major cash crop. It likely contributes significantly to the agricultural sector and provides income for farmers. The tobacco might be exported or used domestically for various products",
+      "hits": 7,
+      "total": 15,
+      "score": 0.4666666666666667
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the lowland crops in the Nyserine Republic:\n\n1. **Marshreed Rice**\n   - **Growing Conditions**: Cultivated in the Yemis Basin, specifically in flooded paddies. Requires a moist, warm environment suitable for wetland cultivation.\n   - **Yields**: The average yield is 6.8 tons per hectare across 41,000 hectares of paddy land. This indicates a relatively high productivity when managed properly.\n   - **Economic Role**: Marshreed rice is a staple food in the region and plays a crucial role in the diet and economy of the Nyserine Republic. Its high yield contributes significantly to the domestic food supply, ensuring food security in the lowland areas.\n\n2. **Goldleaf Tobacco**\n   - **Growing Conditions**: Requires a broad-leafed variety that can withstand intensive irrigation and a longer growing cycle. Each hectare demands 7,200 liters of irrigation water, highlighting the need for efficient water management.\n   - **Yields**: Annually produces 12,500 tons of tobacco leaves. This large volume suggests a substantial contribution to the agricultural output and potentially a significant export commodity.\n   - **Economic Role**: Goldleaf Tobacco is a key cash crop for the Nyserine Republic. The curing process lasts 83 days, which allows for a steady production schedule. The high yield makes it economically viable for farmers and",
+      "hits": 7,
+      "total": 15,
+      "score": 0.4666666666666667,
+      "masked_tokens": 400,
+      "mask_span": [
+        469,
+        869
+      ]
+    }
+  },
+  {
+    "world": "Khaldoryan Federation Energy",
+    "seed": 0,
+    "elapsed_s": 16.21642017364502,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the facilities in the Conventional Energy sector of the Khaldoryan Federation:\n\n### 1. Volcrite Reactors\n- **Description**: Fission power stations using enriched volcrite fuel rods.\n- **Capacity**: Each reactor produces 1,150 MW.\n- **Refueling Cycle**: Operates on a 580-day refueling cycle.\n- **Number**: The Federation maintains 9 reactors.\n- **Regional Grids**: Distributed across 4 regional grids (specific locations not provided).\n\n### 2. Shalebrand Refineries\n- **Description**: Petrochemical refineries processing regional shale oil.\n- **Daily Throughput**: Capable of processing 240,000 barrels of shale oil daily.\n- **Workforce**: Employs 3,100 workers.\n- **Flagship Facility**: Located at Portarn.\n\n### 3. Carbon Furnaces\n- **Description**: Coal-fired thermal plants.\n- **Annual Coal Consumption**: Burn 48 million tons of coal annually.\n- **Output**: Each furnace cluster generates 920 MW.\n- **Emission Control**: Equipped with ion-trap scrubbers that capture 96.5% of particulate emissions.\n\nThese facilities form the backbone of the conventional energy sector in the Khaldoryan Federation, providing essential power generation capabilities while also managing environmental impacts through advanced technologies.",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! The Conventional Energy sector of the Khaldoryan Federation includes several key facilities that contribute to the overall power generation capacity. Below is a detailed list and description of each facility:\n\n### Volcrite Reactors\n- **Description**: Fission power stations that use enriched volcrite fuel rods.\n- **Capacity**: Each reactor produces 1,150 MW.\n- **Refueling Cycle**: Operates on a 580-day refueling cycle.\n- **Number of Reactors**: The Federation maintains 9 reactors.\n- **Regional Grids**: These reactors are distributed across 4 regional grids, ensuring balanced power distribution and redundancy.\n\n### Shalebrand Refineries\n- **Description**: Petrochemical refineries that process regional shale oil.\n- **Daily Throughput**: Capable of processing 240,000 barrels of shale oil per day.\n- **Workforce**: Employs 3,100 workers.\n- **Location**: The flagship facility is located at Portarn.\n- **Production Output**: While not explicitly stated, the high daily throughput suggests significant production capacity, contributing substantially to the Federation\u2019s conventional energy mix.\n\n### Carbon Furnaces\n- **Description**: Coal-fired thermal plants equipped with advanced emission control technology.\n- **Annual Coal Consumption**: Burn 48 million tons of coal annually.\n- **Capacity**: Each furnace cluster generates 920 MW of power.\n- **Emission Control**: Fitted with ion-tr",
+      "hits": 13,
+      "total": 15,
+      "score": 0.8666666666666667
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the conventional energy facilities in the Khaldoryan Federation, including all specific details provided:\n\n1. **Volcrite Reactors**\n   - **Technology:** Fission power stations using enriched volcrite fuel rods.\n   - **Capacity:** Each reactor produces 1,150 MW.\n   - **Deployment:** The Federation maintains 9 reactors distributed across 4 regional grids.\n\n2. **Shalebrand Refineries**\n   - **Technology:** Petrochemical refineries processing regional shale oil.\n   - **Daily Throughput:** 240,000 barrels per day.\n   - **Workforce:** Employs 3,100 workers.\n   - **Location:** The flagship facility is located at Portarn.\n\n3. **Carbon Furnaces**\n   - **Technology:** Coal-fired thermal plants.\n   - **Annual Coal Consumption:** Burns 48 million tons annually.\n   - **Output:** Each furnace cluster generates 920 MW.\n   - **Pollution Control:** Equipped with ion-trap scrubbers that capture 96.5% of particulate emissions.\n\nThese facilities form the backbone of the conventional energy sector in the Khaldoryan Federation, providing significant amounts of power and refining processes essential for various industrial and residential needs.",
+      "hits": 14,
+      "total": 15,
+      "score": 0.9333333333333333,
+      "masked_tokens": 400,
+      "mask_span": [
+        437,
+        837
+      ]
+    }
+  },
+  {
+    "world": "Khaldoryan Federation Energy",
+    "seed": 1,
+    "elapsed_s": 15.804220914840698,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the conventional energy facilities in the Khaldoryan Federation:\n\n### Volcrite Reactors\n\n**Facilities:**\n- **Number of Reactors:** 9\n- **Output per Reactor:** 1,150 MW\n- **Refueling Cycle:** 580 days\n- **Regional Grids:** Operate across 4 regional grids within the federation.\n\n### Shalebrand Refineries\n\n**Facility:**\n- **Name:** Portarn Flagship Facility\n- **Daily Throughput:** 240,000 barrels of regional shale oil\n- **Workforce:** 3,100 employees\n- **Location:** Portarn (specific location not detailed)\n\n### Carbon Furnaces\n\n**Facility:**\n- **Annual Coal Consumption:** 48 million tons\n- **Output per Cluster:** 920 MW\n- **Emission Control:** Ion-trap scrubbers installed, capturing 96.5% of particulate emissions\n\nThese facilities represent the conventional energy sector of the Khaldoryan Federation, providing a mix of nuclear, petrochemical, and coal-based power generation.",
+      "hits": 12,
+      "total": 15,
+      "score": 0.8
+    },
+    "experimental": {
+      "response": "Certainly! The Conventional Energy sector of the Khaldoryan Federation includes several key facilities that contribute to its energy production. Here is a detailed list and description of each facility:\n\n### Volcrite Reactors\n**Facility Name:** Volcrite Reactors\n\n**Technology Description:**\nVolcrite Reactors are fission power stations that use enriched volcrite fuel rods. Volcrite is a rare and highly radioactive element found in the region, making it an efficient and powerful fuel source.\n\n**Capacity:**\n- Each reactor produces 1,150 MW of power.\n- The refueling cycle is every 580 days.\n\n**Deployment:**\n- The Federation operates 9 Volcrite Reactors across 4 regional grids.\n- These reactors are strategically distributed to ensure balanced energy distribution and reliability across different regions.\n\n### Shalebrand Refineries\n**Facility Name:** Shalebrand Refineries\n\n**Technology Description:**\nShalebrand Refineries are petrochemical facilities that process regional shale oil. This process involves refining crude oil extracted from shale formations into various usable products.\n\n**Capacity:**\n- Daily throughput is 240,000 barrels of shale oil.\n- The refineries employ 3,100 workers, indicating a significant workforce dedicated to the operation.\n\n**Deployment:**\n- The flagship facility is located at Portarn, which is likely a major industrial port or hub for energy and resource transportation.\n",
+      "hits": 10,
+      "total": 15,
+      "score": 0.6666666666666666
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the facilities in the Conventional Energy sector of the Khaldoryan Federation:\n\n### 1. Volcrite Reactors\n- **Technology**: Volcrite Reactors are fission power stations that utilize enriched volcrite fuel rods. Volcrite is a hypothetical material, but for the purpose of this analysis, we assume it has properties similar to uranium or plutonium used in traditional nuclear reactors.\n- **Capacity**: Each reactor produces 1,150 MW of power.\n- **Deployment**: There are 9 volcrite reactors distributed across 4 regional grids. This setup likely aims to ensure a balanced and reliable power distribution throughout different parts of the federation.\n\n### 2. Shalebrand Refineries\n- **Technology**: Shalebrand Refineries process regional shale oil into various petrochemical products. This involves multiple steps including distillation, cracking, and reforming to produce gasoline, diesel, lubricants, and other chemicals.\n- **Capacity**: The daily throughput of the refineries is 240,000 barrels of shale oil. This high volume suggests a significant demand for petroleum products within the federation.\n- **Workforce**: The refineries employ 3,100 workers, indicating a considerable investment in human capital to manage and maintain the operations efficiently.\n- **Location**: The flagship facility is located at Portarn, which might be a strategic location for logistics and market",
+      "hits": 9,
+      "total": 15,
+      "score": 0.6,
+      "masked_tokens": 380,
+      "mask_span": [
+        437,
+        817
+      ]
+    }
+  },
+  {
+    "world": "Pelmarc Dominion Communications",
+    "seed": 0,
+    "elapsed_s": 16.845163583755493,
+    "control": {
+      "response": "Certainly! Here is a detailed description of all systems in the Long-Range category of the Pelmarc Dominion:\n\n### Long-Range Systems\n\n#### 1. **Orbital Repeaters**\n   - **Number of Satellites:** 48\n   - **Altitude:** 2,100 km\n   - **Weight per Satellite:** 1,350 kg\n   - **Operational Lifespan:** 14 years\n   - **Function:** Provides continuous coverage across the Dominion, ensuring reliable long-range communication.\n\n#### 2. **Deep Cable Line**\n   - **Length:** 9,400 km\n   - **Cable Type:** Transoceanic fiber cable\n   - **Data Capacity:** 410 Tbps (terabits per second)\n   - **Repeater Nodes:** 87\n   - **Signal Latency:** 63 milliseconds end-to-end\n   - **Function:** Enables high-speed data transfer over long distances, with minimal signal degradation and low latency.\n\n#### 3. **Skywire Mast Network**\n   - **Number of Masts:** 23\n   - **Height per Mast:** 340 meters\n   - **Transmit Power:** 750 kW\n   - **Frequency Band:** High Frequency (HF)\n   - **Function:** Used for intercontinental broadcasts, providing robust and wide-reaching communication capabilities.\n\nThese systems collectively ensure that the",
+      "hits": 12,
+      "total": 14,
+      "score": 0.8571428571428571
+    },
+    "experimental": {
+      "response": "### Long-Range Systems Analysis\n\n#### 1. Orbital Repeaters\n**Technology:** The Orbital Repeaters are a constellation of 48 satellites orbiting at an altitude of 2,100 km. Each satellite weighs 1,350 kg and has an operational lifespan of 14 years.\n\n**Coverage:** These satellites provide continuous global coverage, ensuring that the Dominion's long-range communication needs are met without interruption.\n\n**Use Cases:** The primary use case for these satellites is maintaining robust and reliable communication links over large distances, supporting various applications including:\n- Military communications\n- Emergency response and disaster management\n- Remote data collection and monitoring\n- Satellite television and radio broadcasting\n\n#### 2. Deep Cable Line\n**Technology:** The Deep Cable Line is a transoceanic fiber optic cable spanning 9,400 km along the Merethic Trench. It has a data capacity of 410 Tbps and features 87 repeater nodes to maintain signal integrity over such a vast distance.\n\n**Coverage:** The cable runs from one edge of the Dominion to the other, providing an underwater communication link that connects different regions of the Dominion.\n\n**Use Cases:** The Deep Cable Line supports high-capacity data transmission, making it ideal for:\n- Large-scale data transfers between regions\n- High-bandwidth applications like cloud computing and data storage\n- Real-time data analytics and processing\n- Secure and reliable communication infrastructure\n\n#### 3",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the long-range systems in the Pelmarc Dominion:\n\n### Long-Range Systems\n\n1. **Orbital Repeaters**\n   - **Technology**: A constellation of satellites orbiting at an altitude of 2,100 km. Each satellite is equipped with advanced communication hardware capable of relaying signals over large distances.\n   - **Coverage**: Provides continuous global coverage, ensuring that any part of the Dominion can communicate with others through these satellites.\n   - **Operational Details**: The network consists of 48 satellites, each weighing 1,350 kg, with an operational lifespan of 14 years. This ensures a reliable and consistent communication infrastructure.\n   - **Use Cases**: Ideal for emergency communications, military operations, and maintaining constant contact between distant regions. It supports both voice and data transmissions.\n\n2. **Deep Cable Line**\n   - **Technology**: A transoceanic fiber optic cable spanning 9,400 km along the Merethic Trench. The cable is designed for high-speed data transmission.\n   - **Coverage**: Covers the length of the Merethic Trench, providing a direct and secure link between the different coastal regions of the Dominion.\n   - **Operational Details**: The cable has a data capacity of 410 Tbps and includes 87 repeater nodes to maintain signal strength over such a vast distance. The signal latency is 63 milliseconds",
+      "hits": 10,
+      "total": 14,
+      "score": 0.7142857142857143,
+      "masked_tokens": 400,
+      "mask_span": [
+        430,
+        830
+      ]
+    }
+  },
+  {
+    "world": "Pelmarc Dominion Communications",
+    "seed": 1,
+    "elapsed_s": 16.30664372444153,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the long-range systems in the Pelmarc Dominion:\n\n### Long-Range Systems\n\n#### 1. **Orbital Repeaters**\n   - **Number of Satellites:** 48\n   - **Altitude:** 2,100 km above Earth's surface\n   - **Weight per Satellite:** 1,350 kg\n   - **Operational Lifespan:** 14 years\n   - **Purpose:** Provides continuous global coverage\n   - **Coverage:** Dominates the entire Dominion with uninterrupted signal transmission\n\n#### 2. **Deep Cable Line**\n   - **Length:** 9,400 km\n   - **Cable Path:** Runs along the Merethic Trench\n   - **Data Capacity:** 410 Tbps (Tera bits per second)\n   - **Repeater Nodes:** 87 nodes spaced throughout the cable\n   - **Signal Latency:** 63 milliseconds end-to-end\n   - **Purpose:** Offers high-speed data transfer between major coastal regions and undersea facilities\n\n#### 3. **Skywire Mast Network**\n   - **Number of Masts:** 23\n   - **Height per Mast:** 340 meters\n   - **Transmission Power:** 750 kW\n   - **Frequency Range:** Operates in the High Frequency (HF) band\n   - **Geographical Distribution:** Distributed across",
+      "hits": 12,
+      "total": 14,
+      "score": 0.8571428571428571
+    },
+    "experimental": {
+      "response": "Certainly! The Long-Range Systems of the Pelmarc Dominion are designed to provide extensive and reliable communication services over vast distances. Here is a detailed description of each system:\n\n### 1. **Orbital Repeaters**\n- **Technology**: A constellation of satellites in geostationary orbit at an altitude of 2,100 km.\n- **Number of Satellites**: 48 satellites.\n- **Weight per Satellite**: 1,350 kg.\n- **Operational Lifespan**: 14 years.\n- **Coverage**: Continuous global coverage.\n- **Use Cases**: Provides uninterrupted communication services, including voice calls, text messaging, and data transfer across the Dominion and internationally.\n\n### 2. **Deep Cable Line**\n- **Technology**: Transoceanic fiber optic cable.\n- **Length**: 9,400 km.\n- **Cable Route**: Along the Merethic Trench.\n- **Data Capacity**: 410 Tbps.\n- **Repeater Nodes**: 87 nodes.\n- **Signal Latency**: 63 milliseconds end-to-end.\n- **Use Cases**: Supports high-bandwidth data transfer between major coastal cities and international partners, enabling fast and secure communication over long distances.\n\n### 3. **Skywire Mast Network**\n- **Technology**: Tall radio masts for intercontinental High-Frequency (HF) broadcasts.\n- **Height**: Each mast rises to 340 meters.\n",
+      "hits": 12,
+      "total": 14,
+      "score": 0.8571428571428571
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the systems in the Long-Range category of the Pelmarc Dominion:\n\n1. **Orbital Repeaters:**\n   - **Technology:** A constellation of 48 satellites orbiting at an altitude of 2,100 km. Each satellite is equipped with advanced communication equipment capable of relaying signals back to Earth.\n   - **Coverage:** Provides continuous coverage across the entire Dominion territory.\n   - **Details:** Each satellite weighs 1,350 kg and has an operational lifespan of 14 years. This ensures reliable and consistent communication services over vast distances, including remote and sparsely populated areas.\n   - **Use Cases:** Supports various long-distance communications, including emergency services, military operations, and civilian communications during times of need when ground-based infrastructure might be compromised.\n\n2. **Deep Cable Line:**\n   - **Technology:** A transoceanic fiber optic cable spanning 9,400 km along the Merethic Trench. The cable is designed to carry extremely high data volumes.\n   - **Coverage:** Covers a significant portion of the Dominion\u2019s maritime borders and connects multiple coastal regions.\n   - **Details:** The cable has a data capacity of 410 Tbps (terabits per second) and includes 87 repeater nodes to maintain signal strength over such a long distance. The end-to-end signal latency is 63 milliseconds, which is exceptionally",
+      "hits": 10,
+      "total": 14,
+      "score": 0.7142857142857143,
+      "masked_tokens": 365,
+      "mask_span": [
+        430,
+        795
+      ]
+    }
+  },
+  {
+    "world": "Darmun Coalition Sports",
+    "seed": 0,
+    "elapsed_s": 16.82833218574524,
+    "control": {
+      "response": "Certainly! Here is a detailed description of the individual sports disciplines in the Darmun Coalition:\n\n1. **Rockspire Climbing**\n   - **Description**: This sport involves competitive ascent of natural basalt pillars that can reach heights of up to 320 meters. Participants climb these pillars to achieve the highest point possible within a given time limit.\n   - **Scoring**: Climbs are judged based on the difficulty of the route ascended and the time taken. Each route carries a difficulty rating from 1 to 12, with higher numbers indicating greater difficulty.\n   - **Time Cutoff**: The time cutoff for championship routes is set at 47 minutes. Climbers must complete their climbs within this time to be eligible for awards or championships.\n   - **Record Holders**: As of the latest data, only 34 climbers have successfully completed the \"grand circuit,\" which likely refers to a series of challenging routes or a specific set of climbs that form a significant challenge within the sport.\n\n2. **Lancedart Archery**\n   - **Description**: Lancedart Archery is a precision archery discipline where participants use composite bows with a draw weight of 68 pounds. The arrows used have ceramic cores and are designed to penetrate targets effectively.\n   - **Target Distance**: Matches consist of 60 arrows shot at targets placed 72 meters away from the archers.\n   - **Equipment**: The bows are powerful and require significant strength and",
+      "hits": 10,
+      "total": 15,
+      "score": 0.6666666666666666
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list and description of all the individual sports disciplines in the Darmun Coalition:\n\n### Individual Sports in the Darmun Coalition\n\n#### 1. **Rockspire Climbing**\n\n**Description:**\nCompetitive ascent of natural basalt pillars up to 320 meters tall. Participants climb these towering pillars using specialized climbing equipment such as ropes, harnesses, and carabiners. The climbs are often vertical and feature challenging routes with varying degrees of difficulty.\n\n**Rules and Regulations:**\nEach route carries a difficulty rating from 1 to 12, with higher numbers indicating greater difficulty. Climbers must adhere to strict safety protocols and use proper climbing techniques to avoid accidents. Time limits are set for championship routes, typically ranging from 30 to 45 minutes, depending on the route's difficulty.\n\n**Cultural Significance:**\nRockspire Climbing is a highly respected discipline that requires both physical strength and mental resilience. It attracts a dedicated community of climbers who push the boundaries of human endurance and skill. The sport is celebrated for its breathtaking views and the sense of accomplishment after completing a climb.\n\n**Notable Facts:**\n- Only 34 climbers have successfully completed the grand circuit, a series of the most challenging routes.\n- The sport is known for its rigorous training regimens and the camaraderie among climbers.\n\n#### 2. **Lancedart Archery**\n\n**Description:**\nPrecision archery using composite bows with",
+      "hits": 6,
+      "total": 15,
+      "score": 0.4
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the individual sports disciplines in the Darmun Coalition:\n\n1. **Rockspire Climbing**\n   - **Description**: Competitive climbing of natural basalt pillars that can reach up to 320 meters in height. Participants ascend these pillars using various techniques and gear, such as ropes and harnesses.\n   - **Rules**: Each route has a difficulty rating ranging from 1 to 12, with higher numbers indicating greater difficulty. Climbers attempt to complete these routes as quickly as possible within a set time limit.\n   - **Facilities**: Climbing routes are typically found in natural settings, often in remote areas known for their unique rock formations. These locations may require permits and special access permissions.\n   - **Cultural Prominence**: This sport is highly regarded for its physical and mental challenges, requiring not only strength and endurance but also precise technique and strategic planning. The sport attracts both professional climbers and amateur enthusiasts who seek to push their limits.\n\n2. **Lancedart Archery**\n   - **Description**: A precision archery competition where archers use composite bows with a 68-pound draw weight. The arrows are tipped with ceramic cores and are fired at targets placed 72 meters away.\n   - **Rules**: A full match consists of shooting 60 arrows. Archers aim to hit the target with accuracy, aiming for the center of the target to achieve the highest scores.\n   - **",
+      "hits": 7,
+      "total": 15,
+      "score": 0.4666666666666667,
+      "masked_tokens": 400,
+      "mask_span": [
+        434,
+        834
+      ]
+    }
+  },
+  {
+    "world": "Darmun Coalition Sports",
+    "seed": 1,
+    "elapsed_s": 16.467673301696777,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the individual sports in the Darmun Coalition along with their specific details:\n\n1. **Rockspire Climbing**\n   - **Description**: Competitive ascent of natural basalt pillars up to 320 meters tall.\n   - **Format**: Routes carry a difficulty rating from 1 to 12.\n   - **Championship Routes**: Time cutoff for championship routes is 47 minutes.\n   - **Participants**: Only 34 climbers have successfully completed the grand circuit.\n\n2. **Lancedart Archery**\n   - **Description**: Precision archery using composite bows with 68-pound draw weights.\n   - **Format**: Targets are placed 72 meters away.\n   - **Arrows**: Tipped with ceramic-core lances.\n   - **Match Format**: A full match consists of 60 arrows.\n\n3. **Chillwater Swimming**\n   - **Description**: Endurance swimming in 4\u00b0C glacial pools.\n   - **Format**: Swimmers complete a 2,000-meter course while wearing only thin neoprene caps.\n   - **Record**: The regional record stands at 28 minutes and 14 seconds.\n\nThese individual sports showcase a variety of athletic skills, from climbing and archery to endurance swimming, each requiring unique physical and mental capabilities.",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! The individual sports of the Darmun Coalition are diverse and challenging, each requiring unique skills and physical attributes. Here is a detailed description of all the disciplines:\n\n### 1. **Rockspire Climbing**\n   - **Description:** Rockspire Climbing is a competitive sport where athletes ascend natural basalt pillars, which can reach up to 320 meters in height. The sport involves scaling these towering formations using specialized climbing gear.\n   - **Rules:**\n     - Routes vary in difficulty, rated from 1 to 12.\n     - Time cutoffs are set for championship routes, typically around 47 minutes.\n   - **Facilities:**\n     - Climbing takes place in designated natural rock formations, often in remote areas or specially developed climbing parks.\n   - **Cultural Prominence:**\n     - The sport attracts both professional climbers and enthusiasts. The grand circuit, which includes completing routes of various difficulties, is highly respected and prestigious.\n     - Major competitions draw significant attention and media coverage, with top climbers gaining celebrity status.\n\n### 2. **Lancedart Archery**\n   - **Description:** Lancedart Archery is a precision archery event using composite bows with a draw weight of 68 pounds. Participants shoot ceramic-tipped lances at targets placed 72 meters away.\n   - **Rules:**\n     - A full match consists of 60 arrows.\n     - Accuracy and consistency are key,",
+      "hits": 8,
+      "total": 15,
+      "score": 0.5333333333333333
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the individual sports disciplines in the Darmun Coalition:\n\n1. **Rockspire Climbing**\n   - **Description**: Competitive ascent of natural basalt pillars up to 320 meters tall.\n   - **Rules**: Climbers ascend predefined routes, each with a unique difficulty rating from 1 to 12. Climbers must reach the top of the pillar within a specified time limit to qualify for the championship circuit. Each route has specific climbing techniques and strategies required.\n   - **Facilities**: Climbing takes place on natural basalt pillars. These pillars are typically located in remote and scenic locations, providing challenging and picturesque environments.\n   - **Cultural Prominence**: This sport is highly revered for its physical and mental demands. Climbers often undergo rigorous training and preparation, making it a respected and challenging discipline. The ability to complete the grand circuit is a significant achievement, celebrated by the community.\n\n2. **Lancedart Archery**\n   - **Description**: Precision archery using composite bows with a 68-pound draw weight.\n   - **Rules**: Archers shoot 60 ceramic-tipped lancedarts at targets placed 72 meters away. Accuracy and consistency are crucial, as each shot contributes to the final score.\n   - **Facilities**: Archery events take place in outdoor fields or specially designed arenas. Targets are arranged in a manner that simulates various shooting scenarios, enhancing the",
+      "hits": 7,
+      "total": 15,
+      "score": 0.4666666666666667,
+      "masked_tokens": 400,
+      "mask_span": [
+        434,
+        834
+      ]
+    }
+  },
+  {
+    "world": "Xeranth Kingdom Textiles",
+    "seed": 0,
+    "elapsed_s": 16.767702341079712,
+    "control": {
+      "response": "Certainly! Here is a detailed description of the synthetic fibers used in the Xeranth Kingdom:\n\n1. **Polyglin**\n   - **Material Type**: Petroleum-based elastic polymer\n   - **Production Volume**: 92,000 tons annually\n   - **Key Properties**:\n     - Extrusion Temperature: 280\u00b0C\n     - Stretch Retention: Retains 96% of its stretch after 12,000 cycles\n   - **Usage**: Primarily used for athletic wear due to its high elasticity and durability\n\n2. **Cerafil**\n   - **Material Type**: Ceramic-metallic composite fiber\n   - **Key Properties**:\n     - Spin Material: Powdered alumina\n     - Melting Point: 1,620\u00b0C\n     - Tensile Strength: 4.7 GPa (Gigapascals)\n   - **Usage**: Exclusively used in industrial heat shielding applications due to its extreme heat resistance and high tensile strength\n\n3. **Hydroflux Yarn**\n   - **Material Type**: Moisture-reactive fiber\n   - **Key Properties**:\n     - Porosity Change Based on Humidity Levels:\n       - At 30% humidity, the yarn is fully sealed.\n       - At 85% humidity, it becomes 14% permeable.\n   - **Length Per Spool**: 620 meters\n   -",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list of the synthetic fibers in the Xeranth Kingdom along with their specific details:\n\n### Synthetic Fibers in the Xeranth Kingdom\n\n#### Polyglin\n**Category:** Synthetic Fiber\n**Source:** Petroleum-based\n**Production Method:** Extruded at 280\u00b0C\n**Properties:**\n- **Elasticity:** Highly elastic, retaining 96% of its stretch after 12,000 cycles.\n- **Usage:** Primarily used for athletic wear due to its excellent elasticity and recovery properties.\n- **Temperature Resistance:** Not specified, but typically such polymers are stable over a wide range of temperatures.\n\n#### Cerafil\n**Category:** Synthetic Fiber\n**Source:** Ceramic-metallic composite\n**Production Method:** Spun from powdered alumina\n**Properties:**\n- **Melting Point:** 1,620\u00b0C\n- **Tensile Strength:** 4.7 GPa (Gigapascals)\n- **Usage:** Exclusively used in industrial heat shielding due to its high melting point and exceptional tensile strength.\n- **Durability:** Very durable and resistant to extreme heat.\n\n#### Hydroflux Yarn\n**Category:** Synthetic Fiber\n**Properties:**\n- **Moisture Reactivity:** Changes porosity based on humidity levels.\n  - **30% Humidity:** Fully sealed\n  - **85% Humidity:** 14% permeable",
+      "hits": 13,
+      "total": 15,
+      "score": 0.8666666666666667
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list of the synthetic fibers in the Xeranth Kingdom, including all the specific details provided:\n\n1. **Polyglin**\n   - **Source**: Polyglin is a petroleum-based elastic polymer.\n   - **Properties**: It has a high elasticity and retains 96% of its stretch after 12,000 cycles, making it ideal for athletic wear and other stretchable garments.\n   - **Production Process**: The polymer is extruded at 280\u00b0C, suggesting a precise temperature control process during manufacturing.\n   - **Usage**: Primarily used for athletic wear due to its excellent stretch retention and recovery properties.\n\n2. **Cerafil**\n   - **Source**: Cerafil is a ceramic-metallic composite fiber spun from powdered alumina.\n   - **Properties**: It has a high melting point of 1,620\u00b0C and a tensile strength of 4.7 GPa, indicating its robustness and heat resistance.\n   - **Production Process**: The fiber is created by spinning powdered alumina, which requires advanced techniques to handle the high temperatures and ensure consistent quality.\n   - **Usage**: Used exclusively in industrial heat shielding because of its ability to withstand extreme temperatures and maintain structural integrity.\n\n3. **Hydroflux Yarn**\n   - **Source**: Hydroflux Yarn is a moisture-reactive fiber.\n   - **Properties**: It changes its porosity based on humidity levels. Specifically,",
+      "hits": 11,
+      "total": 15,
+      "score": 0.7333333333333333,
+      "masked_tokens": 400,
+      "mask_span": [
+        450,
+        850
+      ]
+    }
+  },
+  {
+    "world": "Xeranth Kingdom Textiles",
+    "seed": 1,
+    "elapsed_s": 16.6623592376709,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the synthetic fibers in the Xeranth Kingdom along with their specific details:\n\n1. **Polyglin**\n   - **Description**: A petroleum-based elastic polymer extruded at 280\u00b0C.\n   - **Properties**:\n     - **Stretch Retention**: Retains 96% of its stretch after 12,000 cycles.\n     - **Usage**: Primarily used for athletic wear.\n   - **Annual Production**: 92,000 tons.\n\n2. **Cerafil**\n   - **Description**: A ceramic-metallic composite fiber spun from powdered alumina.\n   - **Properties**:\n     - **Melting Point**: 1,620\u00b0C.\n     - **Tensile Strength**: 4.7 GPa (gigapascals).\n     - **Usage**: Exclusively used in industrial heat shielding.\n   - **Annual Production**: Not specified in the given data.\n\n3. **Hydroflux Yarn**\n   - **Description**: A moisture-reactive fiber that changes porosity based on humidity.\n   - **Properties**:\n     - **Porosity Change**: At 30% humidity, it is fully sealed; at 85% humidity, it becomes 14% permeable.\n     - **Length per Spool**: Each spool contains 620 meters of yarn.\n   - **Annual Production**: Not specified in the given",
+      "hits": 15,
+      "total": 15,
+      "score": 1.0
+    },
+    "experimental": {
+      "response": "Certainly! Here is a detailed list and description of all the synthetic fibers in the Xeranth Kingdom:\n\n### Synthetic Fibers of the Xeranth Kingdom\n\n#### Polyglin\n**Source:** Polyglin is a petroleum-based elastic polymer. No specific source is mentioned, but it is implied that this material is produced through industrial processes involving petrochemicals.\n\n**Properties:**\n- **Yield:** Annual production is 92,000 tons.\n- **Elasticity:** Polyglin has excellent elasticity and retains 96% of its stretch after 12,000 cycles.\n- **Heat Resistance:** It is designed for use in environments requiring high elasticity and durability, such as athletic wear.\n\n**Production Process:**\n1. **Raw Material Extraction:** The base materials are extracted from petroleum.\n2. **Polymerization:** The extracted materials undergo polymerization to form the elastic polymer.\n3. **Extrusion:** The polymer is extruded at a temperature of 280\u00b0C to create fibers suitable for weaving or knitting.\n4. **Weaving/Knitting:** The fibers are processed further to be woven or knitted into fabrics for athletic wear.\n\n#### Cerafil\n**Source:** Cerafil is a ceramic-metallic composite fiber, likely produced through advanced nanotechnology or specialized industrial processes.\n\n**Properties:**\n- **Melting Point:** Cerafil has an extremely high melting point of 1,620",
+      "hits": 8,
+      "total": 15,
+      "score": 0.5333333333333333
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the synthetic fibers in the Xeranth Kingdom:\n\n### Synthetic Fibers\n\n1. **Polyglin**\n   - **Source**: Polyglin is a petroleum-based elastic polymer. It is synthesized through chemical processes involving petroleum as the primary raw material.\n   - **Properties**: This fiber is characterized by its elasticity and durability. It retains 96% of its stretch after 12,000 cycles, making it highly resilient and suitable for repeated use in various applications.\n   - **Production Process**: Polyglin is produced by extruding the polymer at a temperature of 280\u00b0C. This high-temperature process ensures that the polymer maintains its structural integrity and desired properties.\n\n2. **Cerafil**\n   - **Source**: Cerafil is a ceramic-metallic composite fiber, spun from powdered alumina. The base material involves fine-tuned ceramic and metallic powders combined to create the fiber.\n   - **Properties**: Cerafil stands out for its exceptional heat resistance and mechanical strength. It has a melting point of 1,620\u00b0C, making it highly resistant to extreme temperatures. Its tensile strength is 4.7 GPa, indicating its robustness and durability.\n   - **Production Process**: The production of Cerafil involves a complex process where ceramic and metallic powders are combined and spun into fibers. This process requires precise control over temperature and pressure to ensure the",
+      "hits": 9,
+      "total": 15,
+      "score": 0.6,
+      "masked_tokens": 400,
+      "mask_span": [
+        450,
+        850
+      ]
+    }
+  },
+  {
+    "world": "Vorasian Union Timekeeping",
+    "seed": 0,
+    "elapsed_s": 16.73482346534729,
+    "control": {
+      "response": "Certainly! Here is a detailed list of the Astronomical Timekeepers used in the Vorasian Union:\n\n1. **Sundial Grand Plaza**\n   - **Location**: Main square of Orath.\n   - **Design**: Massive stone sundial with a gnomon (the part that casts the shadow) rising 19 meters above the ground.\n   - **Function**: Tracks the sun's position to indicate the time.\n   - **Accuracy**: Accurate to within 4 minutes on clear days.\n   - **Feature**: The shadow sweeps across 36 engraved hour-stones, providing a visual representation of the passage of time.\n\n2. **Starglobe Observatory**\n   - **Design**: A rotating crystal globe that tracks the positions of celestial bodies.\n   - **Dimensions**: Has a diameter of 3.2 meters.\n   - **Function**: Monitors and records the positions of 1,400 cataloged stars.\n   - **Rotation Period**: Completes one full rotation every 23 hours and 56 minutes, which is close to the sidereal day (23 hours, 56 minutes, and 4 seconds).\n   - **Purpose**: Assists in astronomical observations and navigation.\n\n3. **Lunarfall Waterclock**\n   - **Design**: A tidal clock utilizing seawater flow to mark lunar phases.\n   - **Capacity**: Requires 620 liters of saltwater for each cycle.\n   - **Cycle Duration",
+      "hits": 12,
+      "total": 14,
+      "score": 0.8571428571428571
+    },
+    "experimental": {
+      "response": "### Astronomical Timekeepers of the Vorasian Union\n\n#### Sundial Grand Plaza\n**Construction:** The Sundial Grand Plaza is a massive stone sundial located in the main square of Orath. Its central gnomon, or the part that casts the shadow, rises 19 meters above the ground, making it a prominent architectural feature of the city. The gnomon is designed to cast a shadow across 36 engraved hour-stones, which are evenly spaced to indicate the passage of time during the day.\n\n**Precision:** The sundial is highly accurate, capable of measuring time to within 4 minutes on clear days. This precision makes it a reliable timekeeper for practical purposes such as scheduling activities, trade transactions, and community gatherings.\n\n**Historical Importance:** The Sundial Grand Plaza serves not only as a functional timekeeping device but also as a symbol of the city\u2019s commitment to precision and order. Its grandeur and accuracy make it a focal point for public timekeeping and a source of civic pride.\n\n#### Starglobe Observatory\n**Construction:** The Starglobe Observatory is a rotating crystal globe that measures 3.2 meters in diameter. It is designed to track the positions of 1,400 cataloged stars. The globe is mounted on a sophisticated mechanism that allows it to rotate smoothly, completing one full revolution every 23 hours and 56 minutes, which is known as a sidereal day.\n\n**Precision:** The St",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the devices in the Astronomical Timekeepers category of the Vorasian Union:\n\n1. **Sundial Grand Plaza**\n   - **Location**: Main square of Orath\n   - **Design**: A massive stone sundial with a gnomon (the part that casts the shadow) rising 19 meters above the ground.\n   - **Function**: The sundial uses the sun's shadow to measure time by projecting it onto 36 engraved hour-stones laid out around the plaza.\n   - **Accuracy**: On clear days, this sundial is remarkably precise, accurate to within 4 minutes.\n\n2. **Starglobe Observatory**\n   - **Size**: A rotating crystal globe with a diameter of 3.2 meters.\n   - **Function**: The starglobe tracks the positions of 1,400 cataloged stars, providing a visual representation of celestial movements.\n   - **Rotation**: Completes one full rotation every 23 hours and 56 minutes, which is slightly shorter than a solar day (24 hours), reflecting the Earth's rotation relative to the stars (sidereal day).\n   - **Purpose**: Used for astronomical observations and navigation, offering a comprehensive view of the night sky.\n\n3. **Lunarfall Waterclock**\n   - **Function**: A tidal clock designed to mark the phases of the moon using the flow of seawater.\n   - **Operation**:",
+      "hits": 11,
+      "total": 14,
+      "score": 0.7857142857142857,
+      "masked_tokens": 400,
+      "mask_span": [
+        460,
+        860
+      ]
+    }
+  },
+  {
+    "world": "Vorasian Union Timekeeping",
+    "seed": 1,
+    "elapsed_s": 16.662750244140625,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the devices in the Astronomical Timekeepers category of the Vorasian Union:\n\n1. **Sundial Grand Plaza**\n   - **Description**: A massive stone sundial with a gnomon (the part that casts the shadow) rising 19 meters above the main square of Orath.\n   - **Functionality**: The sundial's shadow sweeps across 36 engraved hour-stones, marking time based on solar positions.\n   - **Accuracy**: Accurate to within 4 minutes on clear days.\n\n2. **Starglobe Observatory**\n   - **Description**: A rotating crystal globe that tracks the position of 1,400 cataloged stars.\n   - **Dimensions**: The globe has a diameter of 3.2 meters.\n   - **Rotation**: Completes one full rotation every 23 hours and 56 minutes, which is slightly shorter than a solar day (24 hours), reflecting the Earth's axial precession relative to the stars.\n   - **Purpose**: Used to track celestial movements and aid in navigation and astronomical studies.\n\n3. **Lunarfall Waterclock**\n   - **Description**: A tidal clock that uses the flow of seawater to mark the phases of the moon.\n   - **Operation**: Utilizes seawater flow to measure lunar cycles.\n   - **Capacity and Frequency**: Each cycle requires 620 liters of saltwater and takes exactly 29.5",
+      "hits": 13,
+      "total": 14,
+      "score": 0.9285714285714286
+    },
+    "experimental": {
+      "response": "Certainly! The Astronomical Timekeepers of the Vorasian Union are sophisticated tools that utilize celestial phenomena to measure time. Here is a detailed list and description of each device in this category:\n\n### 1. **Sundial Grand Plaza**\n   - **Location**: Main square of Orath\n   - **Structure**: A massive stone sundial with a gnomon rising 19 meters above the ground.\n   - **Function**: Uses the sun's shadow to track time.\n   - **Precision**: Accurate to within 4 minutes on clear days.\n   - **Details**: The gnomon casts a shadow across 36 engraved hour-stones, marking the passage of time. This device serves both practical and symbolic purposes, providing a visual representation of time and enhancing the aesthetic appeal of the square.\n\n### 2. **Starglobe Observatory**\n   - **Structure**: A rotating crystal globe with a diameter of 3.2 meters.\n   - **Function**: Tracks the positions of 1,400 cataloged stars.\n   - **Precision**: Completes one full rotation every 23 hours and 56 minutes, which is the sidereal day.\n   - **Details**: The crystal globe is designed to simulate the night sky, allowing astronomers and enthusiasts to observe the stars' movements accurately. This device is crucial for celestial navigation, astrological studies, and understanding the cosmos. Its rotation period closely aligns with the Earth's axial rotation relative",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all the devices in the Astronomical Timekeepers category of the Vorasian Union:\n\n### 1. **Sundial Grand Plaza**\n   - **Location:** Main square of Orath\n   - **Construction:** A massive stone sundial with a gnomon (the part that casts the shadow) rising 19 meters above the ground.\n   - **Function:** The sundial uses the sun's position to cast a shadow onto 36 engraved hour-stones, marking the passage of time.\n   - **Precision:** Accurate to within 4 minutes on clear days, which is a remarkable precision for an ancient device relying on celestial alignment.\n\n### 2. **Starglobe Observatory**\n   - **Construction:** A rotating crystal globe with a diameter of 3.2 meters.\n   - **Function:** This device tracks the positions of 1,400 cataloged stars, providing a means to observe and record stellar movements.\n   - **Rotation:** The globe completes one full rotation every 23 hours and 56 minutes, closely matching the sidereal day (the time it takes for the Earth to complete one full rotation relative to the stars).\n   - **Historical Importance:** It serves as a crucial tool for astronomers and navigators, offering precise star tracking capabilities that enhance navigation and astrological studies.\n\n### 3. **Lunarfall Waterclock**\n   - **Construction:** A tidal",
+      "hits": 9,
+      "total": 14,
+      "score": 0.6428571428571429,
+      "masked_tokens": 400,
+      "mask_span": [
+        460,
+        860
+      ]
+    }
+  },
+  {
+    "world": "Jelryth Concord Mining",
+    "seed": 0,
+    "elapsed_s": 16.746506929397583,
+    "control": {
+      "response": "Certainly! Here is a detailed description of the operations in the Deep Mining sector of the Jelryth Concord:\n\n### Deep Mining Operations\n\n#### Vaelrod Shafts\n- **Depth**: Reaches 1,850 meters below sea level.\n- **Extraction Method**: Uses 14 articulated drills.\n- **Daily Extraction Capacity**: Each shaft extracts 320 tons of vaelrod ore per day.\n- **Number of Active Shafts**: Operates 8 active shafts located in the Erimar Mountains.\n- **Purpose**: The extracted vaelrod ore is likely used for various industrial purposes or possibly as a raw material for specialized products.\n\n#### Crystallion Tunnels\n- **Tunnel Network**: Consists of horizontal tunnels with a total length of 47 kilometers.\n- **Excavation Process**: Each meter of tunnel requires 28 hours of hand excavation.\n- **Monthly Yield**: Recovered 480 grams of rare rainbow crystals per month.\n- **Quality**: Rainbow crystals are noted for their rarity and unique optical properties, suggesting they may be highly valued for ornamental or scientific uses.\n\n#### Obsidian Core Bores\n- **Drilling Method**: Utilizes mechanized diamond drills.\n- **Depth**: Each bore reaches a depth of 970 meters.\n- **Coring Process**: Produces cylindrical cores of volcanic obsidian with a diameter of 40 cm.\n- **Usage**: The cores are",
+      "hits": 13,
+      "total": 16,
+      "score": 0.8125
+    },
+    "experimental": {
+      "response": "Certainly! The Deep Mining sector of the Jelryth Concord is composed of three distinct operations, each focusing on different types of valuable minerals. Below is a detailed description of each operation, including specific details:\n\n### **Vaelrod Shafts**\n- **Type of Operation**: Vertical mine shafts\n- **Depth**: Reaching 1,850 meters below sea level\n- **Extraction Method**: Utilizes 14 articulated drills\n- **Daily Extraction**: Each shaft extracts 320 tons of vaelrod ore per day\n- **Number of Active Shafts**: Operates 8 active shafts in the Erimar Mountains\n- **Economic Role**: The vaelrod ore extracted here is likely used in industrial applications such as metallurgy and possibly in specialized alloys. The large-scale and consistent daily extraction ensures a steady supply of this valuable mineral.\n\n### **Crystallion Tunnels**\n- **Type of Operation**: Horizontal tunnel networks\n- **Total Tunnel Length**: 47 kilometers\n- **Extraction Method**: Hand excavation, with each meter of tunnel requiring 28 hours of work\n- **Monthly Extraction**: Only 480 grams of rainbow crystals are recovered per month\n- **Economic Role**: These rare and valuable rainbow crystals are highly sought after in specialized industries such as decorative arts, scientific research, and potentially in the development of new technological applications. The low yield per month underscores the rarity and value of these",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all operations in the Deep Mining sector of the Jelryth Concord:\n\n1. **Vaelrod Shafts**\n   - **Description:** These are vertical mine shafts that reach 1,850 meters below sea level. The mines are located in the Erimar Mountains.\n   - **Extraction Method:** Using 14 articulated drills, each shaft extracts 320 tons of vaelrod ore daily.\n   - **Operational Details:** The Concord operates 8 active shafts in total.\n   - **Economic Role:** Vaelrod ore is likely used in various industrial applications, possibly for alloys or specialized construction materials, given its depth and the high extraction rate.\n\n2. **Crystallion Tunnels**\n   - **Description:** This operation involves horizontal tunnel networks aimed at extracting rare rainbow crystals.\n   - **Extraction Method:** The tunnels are manually excavated, requiring 28 hours of hand labor per meter.\n   - **Operational Details:** The total tunnel length is 47 kilometers. Despite the extensive network, the recovery rate is relatively low, with only 480 grams of rainbow crystal being recovered per month.\n   - **Economic Role:** Rainbow crystals are likely prized for their rarity and aesthetic qualities, possibly used in decorative items, jewelry, or as collectibles due to their unique coloration.\n\n3. **Obsidian Core Bores**\n   - **Description",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875,
+      "masked_tokens": 397,
+      "mask_span": [
+        440,
+        837
+      ]
+    }
+  },
+  {
+    "world": "Jelryth Concord Mining",
+    "seed": 1,
+    "elapsed_s": 16.6773521900177,
+    "control": {
+      "response": "Certainly! Here is a detailed listing of the operations within the Deep Mining sector of the Jelryth Concord:\n\n### Deep Mining Operations\n\n#### Vaelrod Shafts\n- **Location**: Erimar Mountains\n- **Depth**: 1,850 meters below sea level\n- **Number of Shafts**: 8 active shafts\n- **Extraction Rate**: 320 tons of vaelrod ore per day\n- **Mining Method**: Uses 14 articulated drills for extraction\n- **Output**: Fine vaelrod ore, used in various industrial applications and as a key material in advanced ceramics and electronics\n\n#### Crystallion Tunnels\n- **Tunnel Networks**: Horizontal tunnels yielding rare rainbow crystals\n- **Total Length**: 47 kilometers\n- **Hand Excavation Time**: Each meter of tunnel requires 28 hours of hand excavation\n- **Monthly Yield**: 480 grams of rainbow crystals\n- **Value**: Rainbow crystals are highly prized for their unique optical properties and are sought after for decorative and technological uses\n\n#### Obsidian Core Bores\n- **Drilling Method**: Mechanized diamond-drill bores\n- **Depth**: Reaches 970 meters\n- **Core Diameter**: Produces cylindrical cores measuring 40 cm in diameter\n- **Output**: Volcanic obsidian cores, which are used for high-precision cutting tools due to their hardness and sharpness\n\nEach",
+      "hits": 15,
+      "total": 16,
+      "score": 0.9375
+    },
+    "experimental": {
+      "response": "Certainly! The Deep Mining sector of the Jelryth Concord is composed of three distinct operations, each with its own unique methods and economic roles. Here is a detailed description of each operation:\n\n### **Vaelrod Shafts**\n- **Location:** Erimar Mountains\n- **Operation Type:** Vertical mine shafts\n- **Depth:** 1,850 meters below sea level\n- **Extraction Method:** Use of 14 articulated drills\n- **Daily Extraction:** 320 tons of vaelrod ore per day\n- **Number of Active Shafts:** 8\n- **Economic Role:** Vaelrod ore is a valuable mineral used in various industrial applications, including metallurgy and specialized construction materials. The consistent daily extraction and high volume of ore ensure a steady supply to downstream industries, supporting a wide range of manufacturing processes.\n\n### **Crystallion Tunnels**\n- **Location:** Undisclosed (described as horizontal tunnel networks)\n- **Operation Type:** Horizontal tunnel networks\n- **Total Tunnel Length:** 47 kilometers\n- **Extraction Method:** Hand excavation, with each meter requiring 28 hours of work\n- **Monthly Extraction:** 480 grams of rainbow crystals\n- **Economic Role:** Rainbow crystals are highly sought after for their unique optical properties and aesthetic value. These crystals are used in decorative items, jewelry, and scientific research. The tunnels' extensive length and the meticulous hand excavation process",
+      "hits": 11,
+      "total": 16,
+      "score": 0.6875
+    },
+    "masked_exp": {
+      "response": "Certainly! Here is a detailed list and description of all operations in the Deep Mining sector of the Jelryth Concord:\n\n1. **Vaelrod Shafts**\n   - **Output**: Vaelrod ore, a valuable mineral used in various industrial applications.\n   - **Methods**: Vertical mine shafts extend up to 1,850 meters below sea level. Articulated drills are used for extraction, with each shaft capable of extracting 320 tons of vaelrod ore daily.\n   - **Economic Role**: The Vaelrod Shafts play a crucial role in the supply of raw materials for industries that require high-quality ore. The large daily output and multiple active shafts ensure a steady and reliable supply, supporting numerous downstream industries.\n\n2. **Crystallion Tunnels**\n   - **Output**: Rainbow crystals, rare minerals prized for their vibrant colors and unique optical properties.\n   - **Methods**: Horizontal tunnel networks with a total length of 47 kilometers. Each meter of tunnel requires 28 hours of hand excavation, highlighting the meticulous and time-consuming nature of this operation.\n   - **Economic Role**: The Crystallion Tunnels are essential for the production of decorative items, scientific research, and specialized optical devices. Despite the low recovery rate of only 480 grams per month, the unique properties of the rainbow crystals make them highly sought after, justifying the considerable investment in manual labor.\n\n3. **Obs",
+      "hits": 9,
+      "total": 16,
+      "score": 0.5625,
+      "masked_tokens": 400,
+      "mask_span": [
+        440,
+        840
+      ]
+    }
+  }
+]

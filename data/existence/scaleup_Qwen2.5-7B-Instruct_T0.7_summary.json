@@ -1,0 +1,64 @@
+{
+  "overall": {
+    "label": "overall",
+    "n": 150,
+    "control_mean": 0.8802402319902319,
+    "experimental_mean": 0.8384545177045177,
+    "rif": 0.041785714285714204,
+    "ci_low": 0.014344318825118073,
+    "ci_high": 0.06922710974631052,
+    "cohens_d": 0.24368684192464846,
+    "t_stat": 2.98454209872826,
+    "p_value": 0.0033202605481755148
+  },
+  "normal": {
+    "label": "position=normal",
+    "n": 75,
+    "control_mean": 0.8805995115995116,
+    "experimental_mean": 0.7815115995115995,
+    "rif": 0.09908791208791201,
+    "ci_low": 0.05683946727731859,
+    "ci_high": 0.1413363568985056,
+    "cohens_d": 0.5308054704914337,
+    "t_stat": 4.596910219133326,
+    "p_value": 1.729666510406156e-05
+  },
+  "swapped": {
+    "label": "position=swapped",
+    "n": 75,
+    "control_mean": 0.8798809523809524,
+    "experimental_mean": 0.895397435897436,
+    "rif": -0.015516483516483603,
+    "ci_low": -0.04562663839410853,
+    "ci_high": 0.014593671361141496,
+    "cohens_d": -0.11662878589760697,
+    "t_stat": -1.0100349139986393,
+    "p_value": 0.3157698289834261
+  },
+  "position_balanced_per_world": {
+    "n_worlds": 15,
+    "mean_rif": 0.04178571428571428,
+    "ci_low": 0.0051926295311892495,
+    "ci_high": 0.07837879904023931,
+    "cohens_d": 0.577882111118756,
+    "t_stat": 2.238127792434126,
+    "p_value": 0.04198265898719271,
+    "per_world": {
+      "Zalorian Empire Economy": 0.09999999999999998,
+      "Meridian Federation Science": 0.039999999999999813,
+      "Thalvian Republic Culture": 0.04285714285714293,
+      "Ashkari Collective Transport": 0.15000000000000002,
+      "Veridian League Education": 0.0,
+      "Kenthara Alliance Medicine": -0.042857142857142816,
+      "Brontium Commonwealth Defense": -0.03749999999999998,
+      "Orvalen Confederation Architecture": 0.0071428571428571175,
+      "Nyserine Republic Agriculture": 0.05999999999999994,
+      "Khaldoryan Federation Energy": -0.06666666666666665,
+      "Pelmarc Dominion Communications": -0.04285714285714293,
+      "Darmun Coalition Sports": 0.09999999999999998,
+      "Xeranth Kingdom Textiles": 0.16666666666666685,
+      "Vorasian Union Timekeeping": 0.09999999999999998,
+      "Jelryth Concord Mining": 0.04999999999999993
+    }
+  }
+}
